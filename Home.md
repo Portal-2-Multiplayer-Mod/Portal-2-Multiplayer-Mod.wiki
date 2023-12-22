@@ -1,1 +1,1 @@
-Welcome to the Portal-2-Multiplayer-Mod wiki!
+If you've found this wiki it means you're looking for the installation guide, contribution guide, or the FAQ. Well rest assured you've come to the right place!
