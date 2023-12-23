@@ -2,7 +2,7 @@ If you've found this wiki, it means you're looking for the installation guide, c
 
 ## Guides/Resources
 
-**[FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ)**
+**[FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions))**
 
 **Installation Guides:**
 
