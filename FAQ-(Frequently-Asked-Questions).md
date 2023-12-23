@@ -7,9 +7,9 @@ Please check out this wiki page before asking your question in the #mod-help cha
 **FAQ Categories:**
 
 - [Current Issues With P2MM (WIP)]()
-- [Setting Up P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ#setting-up-p2mm)
-- [Interacting With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ#interacting-with-p2mm)
-- [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ#in-game-issues)
+- [Setting Up P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#setting-up-p2mm)
+- [Interacting With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
+- [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
 
 -------------------------------------------------
 
