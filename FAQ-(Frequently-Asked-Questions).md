@@ -2,6 +2,8 @@
 
 Please check out this wiki page before asking your question in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!
 
+<img src="https://cdn.discordapp.com/attachments/1027963220851429387/1137802430575280148/F23XqZvX0AE6EOo.png?ex=6591a796&is=657f3296&hm=581efb66262880d015ea987e9ca7e0c90b46228a263989f954ef5e8fab531431&" alt="It Works :D" width="200"/>
+
 **FAQ Categories:**
 
 - [Current Issues With P2MM (WIP)]()
