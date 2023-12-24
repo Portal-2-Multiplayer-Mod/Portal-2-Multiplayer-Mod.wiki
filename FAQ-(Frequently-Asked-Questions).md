@@ -31,9 +31,13 @@ A: It's recommended for players to join using vanilla Portal 2, but other player
 
 A: Depending on your Linux distribution, double-clicking the executable should show a prompt asking if you want to execute the file. If this doesn't happen, you must `chmod` the `.sh`/`.AppImage` file. In your Linux distribution's terminal, use `chmod a+x P2MMLauncher.sh`/`chmod a+x p2mm-*-x86_64.AppImage` (`*` being the launcher version) to give yourself permission to execute the file. You should now be able to run the file.
 
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188248451402711170/image.png?ex=6599d59b&is=6587609b&hm=c2ab23c9feda33c00d6256b18130a91cf3631076ce72cf3ea92505c83462486f&" alt="Run Prompt" width="400"/>
+
 **Q: Why does it say the game path is invalid?**
 
 A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting or manually typing it.
+
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188269348800958544/image.png?ex=6599e911&is=65877411&hm=5b1cf5754f8b1c1cf1fac8f889c789c01def641a912961a05fa5cd463c68da79&" alt="Path Retrival" width="500"/>
 
 **Q: Do I need to port forward to host the mod?**
 
@@ -75,13 +79,25 @@ A: Single-player maps can be started in two ways in the main coop lobby (`mp_coo
 
 A: Before attempting to have people connect to you, make sure you and your clients have that workshop map subscribed and downloaded. They will be disconnected from the server if they do not have the map. For maps we have added support for, please check the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). These have been specifically made for the mod or have had special scripting created to work with the mod. Currently, the maps listed in #community-maps have been confirmed to work. Any other single-player or cooperative maps in the workshop may not work or break when played. Please let us know if you want to suggest a map to be added with custom support.
 
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188270296927580351/image.png?ex=6599e9f3&is=658774f3&hm=fca1aff8e3c14f586406b5638e83ee2fc7f3ff28f02f93e72694dce4709ea50c&" alt="Workshop Maps" width="500"/>
+
 **Q: Can I play maps from other mods?**
 
 A: At the moment, no, but we might add support for it in the future. Some multiplayer mods might work, but they will most likely break because they have yet to be supported. Also, due to the nature of some mods on Steam or in modDB, they most likely contain custom assets that must be downloaded by the host and clients beforehand. These mods also strip most of Portal 2's other maps and assets to free up space. Feel free to try some out at your own risk.
 
 **Q: Can I have both split-screen and have the mod run simultaneously?**
 
-A: To start a session with split-screen, you must begin in the Portal 2 main menu. From there, open the console, then type `ss_map (map name here)`. You need to start on a map with `mp_coop` at the front, or it won't start up correctly and kick you back to the main menu. It is recommended to start in the main coop lobby (`mp_coop_lobby3`), but you can create a session on another map that begins with `mp_coop`. You can not start split-screen on single-player maps. You need to begin in the lobby and switch from there to use split-screen in a single-player map.
+A: To start a session with split-screen, you must begin in the P2MM launcher. You can also do this from the Portal 2 main menu if you've already loaded the mod.
+
+If in the launcher, go to the launcher's settings, "Portal 2 Config", then "Custom Launch Options", and change the default `+map mp_coop_lobby_3` to `+ss_map (map name here)`. The `ss` part stands for split-screen. Start the mod, and you should be playing the mod in split-screen mode. 
+
+If in the Portal 2 main menu, open the console, then type `ss_map (map name here)` and press enter. Start the mod, and you should be playing the mod in split-screen. 
+
+You need to start on a map with `mp_coop` at the front, or it won't start up correctly and kick you back to the main menu. It is recommended to start in the main coop lobby (`mp_coop_lobby3`), but you can create a session on another map that begins with `mp_coop`. You can not start split-screen on single-player maps. You need to begin in the lobby and switch from there to use split-screen in a single-player map.
+
+Do note that not everything might work as intended. The split screen user's username that's playing as P-Body is named "split".
+
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188286015559970846/image.png?ex=6599f897&is=65878397&hm=be7d9048980c3d0702f0bd36b890297bfb36d16fc846b39a92fa6aed1c847bf5&" alt="Splitscreen" width="500"/>
 
 -------------------------------------------------
 
@@ -98,6 +114,8 @@ A: P2MM can cause some weirdness with your cooperative saves. Since saves for co
 **Q: I'm noticing player models sometimes T-Posing. What's that about?**
 
 A: We don't know precisely what the issue with that is. Changing the level or restarting a level usually fixes it. While this does not impact anything, it is funny to see Atlas or P-Body sliding around while T-Posing.
+
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188288952004776036/image.png?ex=6599fb53&is=65878653&hm=23a545bbd182df4fd9e65039a6f9a0a718c5bd370c79b9ccf9af8fd1e97dea0f&" alt="T-POSE" width="500"/>
 
 **Q: People are disconnecting because they don't have a workshop map?**
 
