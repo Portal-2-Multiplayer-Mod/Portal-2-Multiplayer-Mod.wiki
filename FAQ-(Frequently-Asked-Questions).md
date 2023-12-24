@@ -75,6 +75,8 @@ A: This is intentional. For the mod to patch into the single-player maps to allo
 
 A: Single-player maps can be started in two ways in the main coop lobby (`mp_coop_lobby_3`). You can use the chat command `!spchapter (chapter number here)` or the Portal 2 console command `changelevel`. For `changelevel`, you need to know the exact name of the map file. If you use `maps *` in the console, it will display a complete list of available maps. Those with `sp_a` are the official Portal 2 campaign maps. Here is a [link](https://wiki.portal2.sr/List_of_Singleplayer_maps) to the Portal 2 Speedrunning Wiki showing which of the 62 single-player maps are which. We only support those single-player maps. Any other from mods, the workshop, or other sources will either not work or be broken. Any supported single-player maps will be in the #community-maps channel on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
 
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188294985687249056/image.png?ex=659a00f2&is=65878bf2&hm=c9352948c530fbaeb0e40212c6da351892dd7e1b0b43e3c5534a49bd6b287c5a&" alt="Singleplayer" width="500"/>
+
 **Q: How do I play workshop maps?**
 
 A: Before attempting to have people connect to you, make sure you and your clients have that workshop map subscribed and downloaded. They will be disconnected from the server if they do not have the map. For maps we have added support for, please check the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). These have been specifically made for the mod or have had special scripting created to work with the mod. Currently, the maps listed in #community-maps have been confirmed to work. Any other single-player or cooperative maps in the workshop may not work or break when played. Please let us know if you want to suggest a map to be added with custom support.
@@ -115,7 +117,7 @@ A: P2MM can cause some weirdness with your cooperative saves. Since saves for co
 
 A: We don't know precisely what the issue with that is. Changing the level or restarting a level usually fixes it. While this does not impact anything, it is funny to see Atlas or P-Body sliding around while T-Posing.
 
-<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188288952004776036/image.png?ex=6599fb53&is=65878653&hm=23a545bbd182df4fd9e65039a6f9a0a718c5bd370c79b9ccf9af8fd1e97dea0f&" alt="T-POSE" width="500"/>
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188296391005585438/image.png?ex=659a0241&is=65878d41&hm=d31dae1c94cf4895104a3139273d76e0ce597fa6b01b648404eb48d9f7b14ceb&" alt="T-POSE" width="500"/>
 
 **Q: People are disconnecting because they don't have a workshop map?**
 
