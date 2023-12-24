@@ -117,7 +117,7 @@ A: P2MM can cause some weirdness with your cooperative saves. Since saves for co
 
 A: We don't know precisely what the issue with that is. Changing the level or restarting a level usually fixes it. While this does not impact anything, it is funny to see Atlas or P-Body sliding around while T-Posing.
 
-<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188296391005585438/image.png?ex=659a0241&is=65878d41&hm=d31dae1c94cf4895104a3139273d76e0ce597fa6b01b648404eb48d9f7b14ceb&" alt="T-POSE" width="500"/>
+<img src="https://cdn.discordapp.com/attachments/845791759984230433/1188296728475091024/image.png?ex=659a0291&is=65878d91&hm=0f34a2c12bd0cb83821673c40bb66f463d34b40a672167968754826d10ddee7b&" alt="T-POSE" width="500"/>
 
 **Q: People are disconnecting because they don't have a workshop map?**
 
