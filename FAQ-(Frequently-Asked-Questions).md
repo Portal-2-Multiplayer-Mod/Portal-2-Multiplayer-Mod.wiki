@@ -29,7 +29,11 @@ A: It's recommended for players to join using vanilla Portal 2, but other player
 
 **Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
 
-A: Depending on your Linux distribution, double-clicking the executable should show a prompt asking if you want to execute the file. If this doesn't happen, you must `chmod` the `.sh`/`.AppImage` file. In your Linux distribution's terminal, use `chmod a+x P2MMLauncher.sh`/`chmod a+x p2mm-*-x86_64.AppImage` (`*` being the launcher version) to give yourself permission to execute the file. You should now be able to run the file.
+A: There are two reasons for this, one is that you've not given the executable permisison to run. Or, only if you're using the AppImage, you do not have FUSE installed.
+
+FUSE needs to be installed to run AppImages. Some distributions for some reason don't have it installed by default. Information for installing FUSE on your distribution can be found here [AppImageKit's Wiki](https://github.com/AppImage/AppImageKit/wiki/FUSE)
+
+As for giving permisions, depending on your Linux distribution, double-clicking the executable should show a prompt asking if you want to execute the file. If this doesn't happen, you must `chmod` the `.sh`/`.AppImage` file. In your Linux distribution's terminal, use `chmod a+x P2MMLauncher.sh`/`chmod a+x p2mm-*-x86_64.AppImage` (`*` being the launcher version) to give yourself permission to execute the file. You should now be able to run the file.
 
 <img src="https://cdn.discordapp.com/attachments/845791759984230433/1188248451402711170/image.png?ex=6599d59b&is=6587609b&hm=c2ab23c9feda33c00d6256b18130a91cf3631076ce72cf3ea92505c83462486f&" alt="Run Prompt" width="400"/>
 
