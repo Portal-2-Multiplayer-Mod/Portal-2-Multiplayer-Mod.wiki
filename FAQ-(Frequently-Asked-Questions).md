@@ -6,14 +6,17 @@ Please check out this wiki page before asking your question in the #mod-help cha
 
 **FAQ Categories:**
 
-- [Current Issues With P2MM (WIP)]()
+- [Current Issues With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#current-issues)
 - [Setting Up P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#setting-up-p2mm)
 - [Interacting With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
 - [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
 
--------------------------------------------------
+## Current Issues:
 
-## **Setting Up P2MM:**
+- Steam No Login: For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with the mod. But it could also be something else with the mod causing the error. We'll continue to investigate it as we approach the `2.2.0` release of P2MM.
+- Certain Linux Distributions Won't Run: Certain Linux distributions have had issues with running the launcher. Ubuntu has been one of these distrobutions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. For now AppImages are only going to be for `2.2.0` but we will try at some point to make them for `2.1`.
+
+## Setting Up P2MM:
 
 **Q: Does everyone need the mod installed?**
 
@@ -29,7 +32,7 @@ A: It's recommended for players to join using vanilla Portal 2, but other player
 
 **Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
 
-A: There are two reasons for this, one is that you've not given the executable permisison to run. Or, only if you're using the AppImage, you do not have FUSE installed.
+A: There are two reasons for this; one is that you've not given the executable permission to run. Or, only if you're using the AppImage, you do not have FUSE installed.
 
 FUSE needs to be installed to run AppImages. Some distributions for some reason don't have it installed by default. Information for installing FUSE on your distribution can be found here [AppImageKit's Wiki](https://github.com/AppImage/AppImageKit/wiki/FUSE)
 
@@ -58,8 +61,6 @@ A: This means the launcher didn't load the mod onto Portal 2 correctly. Quit the
 **Q: Nobody can join. They keep getting the error "Connection to game server failed"!**
 
 A: This means you misconfigured the port forwarding, or something else is blocking the connection to your play session. Ensure the port is correctly set in the port forwarding settings of your router. If you are using Hamachi, Radmin VPN, playit.gg, ngrok, or anything else, ensure they are configured correctly. The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
-
--------------------------------------------------
 
 ## **Interacting With P2MM:**
 
@@ -95,19 +96,17 @@ A: At the moment, no, but we might add support for it in the future. Some multip
 
 A: To start a session with split-screen, you must begin in the P2MM launcher. You can also do this from the Portal 2 main menu if you've already loaded the mod.
 
-If in the launcher, go to the launcher's settings, "Portal 2 Config", then "Custom Launch Options", and change the default `+map mp_coop_lobby_3` to `+ss_map (map name here)`. The `ss` part stands for split-screen. Start the mod, and you should be playing the mod in split-screen mode. 
+If in the launcher, go to the launcher's settings, "Portal 2 Config", then "Custom Launch Options", and change the default `+map mp_coop_lobby_3` to `+ss_map mp_coop_lobby_3`. The `ss` part stands for split-screen. Start the mod, and you should be playing the mod in split-screen mode.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/splitscreensetup.png?raw=true" alt="splitscreensetup" width="500"/>
 
-If in the Portal 2 main menu, open the console, then type `ss_map (map name here)` and press enter. Start the mod, and you should be playing the mod in split-screen. 
+If in the Portal 2 main menu, open the console, then type `ss_map mp_coop_lobby_3` and press enter. Start the mod, and you should be playing the mod in split-screen.
 
-You need to start on a map with `mp_coop` at the front, or it won't start up correctly and kick you back to the main menu. It is recommended to start in the main coop lobby (`mp_coop_lobby3`), but you can create a session on another map that begins with `mp_coop`. You can not start split-screen on single-player maps. You need to begin in the lobby and switch from there to use split-screen in a single-player map.
+It is recommended to start in the main coop lobby (`mp_coop_lobby3`), but you can create a session on another map that begins with `mp_coop`. You can not start split-screen on single-player maps. You need to begin in the lobby and switch from there to use split-screen in a single-player map.
 
 Do note that not everything might work as intended. The split screen user's username that's playing as P-Body is named "split".
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/splitscreenloaded.png?raw=true" alt="splitscreenloaded" width="500"/>
-
--------------------------------------------------
 
 ## **In-Game Issues:**
 
