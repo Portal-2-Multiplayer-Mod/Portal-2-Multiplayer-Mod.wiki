@@ -1,6 +1,6 @@
 # Welcome to our FAQ (Frequently Asked Questions) page!
 
-Please check out this wiki page before asking your question in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!
+Please check out this wiki page before asking for help in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/itworks.png?raw=true" alt="It Works :D" width="200"/>
 
@@ -11,26 +11,26 @@ Please check out this wiki page before asking your question in the #mod-help cha
 - [Interacting With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
 - [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
 
-## Current Issues:
+## Current Issues With P2MM:
 
 - Steam No Login: For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with the mod. But it could also be something else with the mod causing the error. We'll continue to investigate it as we approach the `2.2.0` release of P2MM.
 - Certain Linux Distributions Won't Run: Certain Linux distributions have had issues with running the launcher. Ubuntu has been one of these distrobutions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. For now AppImages are only going to be for `2.2.0` but we will try at some point to make them for `2.1`.
 
 ## Setting Up P2MM:
 
-**Q: Does everyone need the mod installed?**
+### **Q: Does everyone need the mod installed?**
 
 A: No, only the host needs the mod installed for others to connect.
 
-**Q: WHY IS MY COMPUTER SAYING THIS IS A VIRUS!?!?!?!?!?**
-
-A: We do not have a proper executable certificate because we all are broke, so the `.exe` version of the launcher will be flagged as a virus. You should make an exception if your computer still won't let you run the `.exe`. If you're still skeptical, you can always look at the source code for P2MM in our [GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod).
-
-**Q: Can players join hosts with other Portal 2 mods installed or loaded?**
+### **Q: Can players join hosts with other Portal 2 mods installed or loaded?**
 
 A: It's recommended for players to join using vanilla Portal 2, but other players can have mods like SAR (Source Auto Record) installed and be able to join. Other mods on the host machine that aren't SAR might cause P2MM to be unstable or interfere with its operations, so it is recommended that you disable them before running the mod.
 
-**Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
+### **Q: WHY IS MY COMPUTER SAYING THIS IS A VIRUS!?!?!?!?!?**
+
+A: We do not have a proper executable certificate because we all are broke, so the `.exe` version of the launcher will be flagged as a virus. You should make an exception if your computer still won't let you run the `.exe`. If you're still skeptical, you can always look at the source code for P2MM in our [GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod).
+
+### **Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
 
 A: There are two reasons for this; one is that you've not given the executable permission to run. Or, only if you're using the AppImage, you do not have FUSE installed.
 
@@ -40,13 +40,17 @@ As for giving permisions, depending on your Linux distribution, double-clicking 
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/appimageexecuteprompt.png?raw=true" alt="appimageexecuteprompt" width="400"/>
 
-**Q: Why does it say the game path is invalid?**
+### **Q: Why are the ModFiles still downloading after awhile/failed to download?**
+
+A: The ModFiles are around 13 MB, so this shouldn't be too long of a download. The average internet connection should be able to download this, but there are cases for specific individuals where it is hard to download something of this size. If you are having trouble downloading the ModFiles, we've included a zipped-up version of the ModFiles on the latest [release](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) page. Hopefully, this works as a replacement for the launcher downloading the files for you. Once you've downloaded the zip, take the ModFiles folder and replace the one in your local p2mm folder, which is `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. Before copying over the newly downloaded ModFiles folder, close the launcher, and if there already are `ModFiles` and `.temp` folders, delete them both. You can start the launcher again after copying over the files.
+
+### **Q: Why does it say the game path is invalid?**
 
 A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting or manually typing it.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/fetchpathprompt.png?raw=true" alt="fetchpathprompt" width="500"/>
 
-**Q: Do I need to port forward to host the mod?**
+### **Q: Do I need to port forward to host the mod?**
 
 A: For clients to connect to the host, the host needs to open their router's port for this to work. You must give your clients your public IP with the server's port. We do not have an exact tutorial on how to do this since all routers have different processes for setting up port forwarding. A simple Google search of your router's model relating to port forwarding should help you with your answer.
 
@@ -54,45 +58,45 @@ Hamachi, Radmin VPN, playit.gg, and ngrok are virtual networking tools we recomm
 
 The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
 
-**Q: I'm getting a partner disconnect message and a bunch of text on the top-left corner of my screen when I load into Portal 2!**
+### **Q: I'm getting a partner disconnect message and a bunch of text on the top-left corner of my screen when I load into Portal 2!**
 
 A: This means the launcher didn't load the mod onto Portal 2 correctly. Quit the game and press `Update`. If it asks you if you want to update, press `Yes`. If not, close the launcher and go to the local directory where the P2MM launcher holds its files. `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. Remove the p2mm folder, then open the launcher again. You must correct any settings you've changed again, as they will be reset. Try relaunching the mod. If it doesn't work, make a mod-help post on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
 
-**Q: Nobody can join. They keep getting the error "Connection to game server failed"!**
+### **Q: Nobody can join. They keep getting the error "Connection to game server failed"!**
 
 A: This means you misconfigured the port forwarding, or something else is blocking the connection to your play session. Ensure the port is correctly set in the port forwarding settings of your router. If you are using Hamachi, Radmin VPN, playit.gg, ngrok, or anything else, ensure they are configured correctly. The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
 
 ## **Interacting With P2MM:**
 
-**Q: Does SAR (Source Auto Record) work?**
+### **Q: Does SAR (Source Auto Record) work?**
 
 A: As of version 2.1.0, support for SAR has been added to run alongside the Portal 2 Multiplayer Mod. Any launcher that still needs to be updated to this version will result in the game crashing when it tries to launch.
 
-**Q: One person joined, but everyone else times out or gets a server full error?**
+### **Q: One person joined, but everyone else times out or gets a server full error?**
 
 A: This can occur when you start a multiplayer session through the main menu buttons of Portal 2. Creating a play session this way locks the max player count back to the default two players. The launcher should automatically start you in the coop lobby. If you are in the menu already by some chance, you can properly start a session using the console using `map +mp_coop_lobby_3`. Doing it through the console will not re-lock the player count.
 
-**Q: Why can't I start the single-player campaign from the menu?**
+### **Q: Why can't I start the single-player campaign from the menu?**
 
 A: This is intentional. For the mod to patch into the single-player maps to allow other players to join, you must start in the coop lobby and change maps to the single-player campaign. **See the questions below if you want to play single-player or workshop maps.**
 
-**Q: How do I play single-player maps?**
+### **Q: How do I play single-player maps?**
 
 A: Single-player maps can be started in two ways in the main coop lobby (`mp_coop_lobby_3`). You can use the chat command `!spchapter (chapter number here)` or the Portal 2 console command `changelevel`. For `changelevel`, you need to know the exact name of the map file. If you use `maps *` in the console, it will display a complete list of available maps. Those with `sp_a` are the official Portal 2 campaign maps. Here is a [link](https://wiki.portal2.sr/List_of_Singleplayer_maps) to the Portal 2 Speedrunning Wiki showing which of the 62 single-player maps are which. We only support those single-player maps. Any other from mods, the workshop, or other sources will either not work or be broken. Any supported single-player maps will be in the #community-maps channel on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/singleplayermapbutp2mm.png?raw=true" alt="singleplayermapbutp2mm" width="500"/>
 
-**Q: How do I play workshop maps?**
+### **Q: How do I play workshop maps?**
 
 A: Before attempting to have people connect to you, make sure you and your clients have that workshop map subscribed and downloaded. They will be disconnected from the server if they do not have the map. For maps we have added support for, please check the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). These have been specifically made for the mod or have had special scripting created to work with the mod. Currently, the maps listed in #community-maps have been confirmed to work. Any other single-player or cooperative maps in the workshop may not work or break when played. Please let us know if you want to suggest a map to be added with custom support.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/communitymapschannel.png?raw=true" alt="communitymapschannel" width="500"/>
 
-**Q: Can I play maps from other mods?**
+### **Q: Can I play maps from other mods?**
 
 A: At the moment, no, but we might add support for it in the future. Some multiplayer mods might work, but they will most likely break because they have yet to be supported. Also, due to the nature of some mods on Steam or in modDB, they most likely contain custom assets that must be downloaded by the host and clients beforehand. These mods also strip most of Portal 2's other maps and assets to free up space. Feel free to try some out at your own risk.
 
-**Q: Can I have both split-screen and have the mod run simultaneously?**
+### **Q: Can I have both split-screen and have the mod run simultaneously?**
 
 A: To start a session with split-screen, you must begin in the P2MM launcher. You can also do this from the Portal 2 main menu if you've already loaded the mod.
 
@@ -110,20 +114,20 @@ Do note that not everything might work as intended. The split screen user's user
 
 ## **In-Game Issues:**
 
-**Q: Can I get achievement in P2MM?**
+### **Q: Can I get achievement in P2MM?**
 
 A: No, you can't get achievements in P2MM due to how we perform specific actions in P2MM. We hope to remove this problem in the future and allow players to get achievement progress. Coop campaign progress is another issue we have also have that is influenced by `sv_cheats`. Read below for more info on that.
 
-**Q: Why has some of my coop save progress reset or glitched out?**
+### **Q: Why has some of my coop save progress reset or glitched out?**
 
 A: P2MM can cause some weirdness with your cooperative saves. Since saves for coop are an internal system of Portal 2, we can't control how saving works. Because of how we use sv_cheats (as mentioned above) to perform specific actions, this also contributes to some save weirdness. We will make future efforts to make save progress more stable and allow you to save progress.
 
-**Q: I'm noticing player models sometimes T-Posing. What's that about?**
+### **Q: I'm noticing player models sometimes T-Posing. What's that about?**
 
 A: We don't know precisely what the issue with that is. Changing the level or restarting a level usually fixes it. While this does not impact anything, it is funny to see Atlas or P-Body sliding around while T-Posing.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/tpose.png?raw=true" alt="T-POSE" width="500"/>
 
-**Q: People are disconnecting because they don't have a workshop map?**
+### **Q: People are disconnecting because they don't have a workshop map?**
 
-A: This is a current limitation with P2MM, and why, in #community-maps, we ask for all users to have the map pre-downloaded the workshop map and restart Portal 2 before switching to the workshop map.
+A: This is a current limitation with P2MM, and why, in the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF), we ask for all users to have the map pre-downloaded the workshop map and restart Portal 2 before switching to the workshop map.
