@@ -13,8 +13,19 @@ Please check out this wiki page before asking for help in the #mod-help channel 
 
 ## Current Issues With P2MM:
 
-- Steam No Login: For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with the mod. But it could also be something else with the mod causing the error. We'll continue to investigate it as we approach the `2.2.0` release of P2MM.
-- Certain Linux Distributions Won't Run: Certain Linux distributions have had issues with running the launcher. Ubuntu has been one of these distrobutions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. For now AppImages are only going to be for `2.2.0` but we will try at some point to make them for `2.1`.
+- Steam No Login:
+
+For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with the mod. But it could also be something else with the mod causing the error. We'll continue to investigate it as we approach the `2.2.0` release of P2MM.
+
+- Certain Linux Distributions Won't Run:
+
+Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher not the `.AppImage` due to how the compiled `.sh` fails to access certain system library files among other issues. Ubuntu has been one of these distrobutions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. For now AppImages are only going to be for `2.2.0`.
+
+- Portal 2 Installed On A Different Drive For Windows Systems:
+
+In older versions of the launcher for Windows systems, checks for Portal 2 installed on a different drive were not done correctly, causing the mod not to be mounted correctly. The simplest solution would be to move your Portal 2 installation to your main `C:` drive. A tacky solution if you don't want to move your installation would be to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`\ModFiles\Portal 2\install_dlc\(these files)`) into the `portal2_dlc` folder. From there you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +developer 918612 +clear +map mp_coop_lobby_3` (see image below) then manually start the game through Steam. This manual setup should work. If not, we recommend using the beta `finalcleanup` branch as this issue should be resolved for future version `2.2.0`, figuring out how to move your Portal 2 installation, or simply waiting for the full `2.2.0` release.
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Wiki%20Images/2.0%20Series%20Wiki/FAQ/steamlaunchoptions.png?raw=true" alt="Steam Launch Options" width="600"/>
 
 ## Setting Up P2MM:
 
