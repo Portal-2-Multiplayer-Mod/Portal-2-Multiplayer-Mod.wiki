@@ -24,7 +24,7 @@ A: No, only the host needs the mod installed for others to connect.
 
 ### **Q: Can players join hosts with other Portal 2 mods installed or loaded?**
 
-A: It's recommended for players to join using vanilla Portal 2, but other players can have mods like SAR (Source Auto Record) installed and be able to join. Other mods on the host machine that aren't SAR might cause P2MM to be unstable or interfere with its operations, so it is recommended that you disable them before running the mod.
+A: It's recommended for players to join using vanilla Portal 2, but other players can have mods like [SAR](https://github.com/p2sr/SourceAutoRecord) (Source Auto Record) installed and be able to join. Other mods on the host machine that aren't SAR might cause P2MM to be unstable or interfere with its operations, so it is recommended that you disable them before running the mod.
 
 ### **Q: WHY IS MY COMPUTER SAYING THIS IS A VIRUS!?!?!?!?!?**
 
@@ -70,7 +70,7 @@ A: This means you misconfigured the port forwarding, or something else is blocki
 
 ### **Q: Does SAR (Source Auto Record) work?**
 
-A: As of version 2.1.0, support for SAR has been added to run alongside the Portal 2 Multiplayer Mod. Any launcher that still needs to be updated to this version will result in the game crashing when it tries to launch.
+A: As of version 2.1.0, support for [SAR](https://github.com/p2sr/SourceAutoRecord) has been added to run alongside the Portal 2 Multiplayer Mod. Any launcher that still needs to be updated to this version will result in the game crashing when it tries to launch.
 
 ### **Q: One person joined, but everyone else times out or gets a server full error?**
 
