@@ -1,6 +1,8 @@
 # Welcome to the Portal 2: Multiplayer Mod 2.0 Series Wiki
 
-Here, you can find the installation guides (WIP), contribution guide (WIP), and FAQ for the Portal 2: Multiplayer Mode 2.0 series. Well, rest assured you've come to the right place!
+**WARNING: THIS STUFF IS STILL WIP! NOT EVERYTHING IS READY OR WRITTEN OUT YET!**
+
+Here, you can find the installation guides, contribution guide, and FAQ for the Portal 2: Multiplayer Mode 2.0 series. Well, rest assured you've come to the right place!
 
 ***NOTE: This wiki covers only the 2.0 series of the Portal 2: Multiplayer Mod. If you are looking for the 3.0 series wiki (that has yet to exist, so there is nothing there now), it will be over in the [P2MM: Entanglement repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-Entanglement).***
 
