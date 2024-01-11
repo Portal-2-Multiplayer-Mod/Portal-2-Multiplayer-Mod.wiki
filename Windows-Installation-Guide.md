@@ -14,7 +14,7 @@ After Installation Information:
 * [What To Do Next](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#what-to-do-next)
 * [Need Help?/Other Information](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#need-helpother-information)
 
-This guide will break down each step into more detail for you to understand how to set up and use the mod. You should get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version. This guide will still be tailored to the 2.0 series, but getting the most recent release is still recommended. The Portal 2: Multiplayer Mod will also be called P2MM in this guide.
+This guide will break down each step into more detail for you to understand how to set up and use the mod. You should get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version. This guide will still be tailored to the 2.0 series, but getting the most recent release is still recommended. The Portal 2: Multiplayer Mod will be refered also as P2MM in this guide.
 
 ## Download The Launcher Executable:
 
