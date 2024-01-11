@@ -12,13 +12,23 @@ Here, you can find the installation guides (WIP), contribution guide (WIP), and 
 
 WIP!!! THEY ARE NOT DONE! USE THE [STEAM GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=2458260280) IN THE MEANTIME!
 
-* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)**
+* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)** 90% Complete
 
-* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)**
+* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 0% Complete
 
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)**
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 0% Complete
+
+**Unofficially Supported System Installation Guides:**
+
+WIP
+
+These guides are for systems that aren't officially supported but are there if you want to try because somebody else managed to get it to work. We will not help you out if you want help with these unofficially supported systems.
+
+* **[MacOS Installtion Guide]()** 0% Complete
 
 **Resources:**
+
+* **[Contributions Guide]()** 0% Completed
 
 * **[GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod)**
 
