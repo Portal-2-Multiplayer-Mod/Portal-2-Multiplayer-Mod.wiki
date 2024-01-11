@@ -2,12 +2,17 @@
 
 **Only the host must install the Portal 2: Multiplayer Mod. Portal 2: Multiplayer Mod is only supported on Windows 10 and Windows 11.**
 
-Installing for Windows is quite simple:
+Installing for Windows is as follows:
 
-1. [Download The Launcher Executable]()
-2. [Setup Network Or Software to Allow Clients To Connect]()
-3. [Running the Launcher and Configuring The Portal 2: Multiplayer Mod]()
-4. [Starting The Portal 2: Multiplayer Mod and Inviting Players]()
+1. [Download The Launcher Executable](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#download-the-launcher-executable)
+2. [Setup Network Or Software to Allow Clients To Connect](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#setup-network-or-software-to-allow-clients-to-connect)
+3. [Running the Launcher and Configuring The Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#running-the-launcher-and-configuring-the-portal-2-multiplayer-mod)
+4. [Starting The Portal 2: Multiplayer Mod and Inviting Players](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#starting-the-portal-2-multiplayer-mod-and-inviting-players)
+
+After Installation Information:
+
+* [What To Do Next](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#what-to-do-next)
+* [Need Help?/Other Information](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#need-helpother-information)
 
 This guide will break down each step into more detail for you to understand how to set up and use the mod. You should get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version. This guide will still be tailored to the 2.0 series, but getting the most recent release is still recommended. The Portal 2: Multiplayer Mod will also be called P2MM in this guide.
 
@@ -15,7 +20,7 @@ This guide will break down each step into more detail for you to understand how 
 
 Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2MM works only on Windows 10 and 11 systems.
 
-If you want to compile or run directly from the source code, please follow the start of our [Contributions]() wiki guide.
+If you want to compile or run directly from the source code, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
 <img src="?raw=true" alt="Latest Download Page" width="200"/>
 
@@ -65,7 +70,7 @@ Here is a breakdown of the P2MM launcher main menu and a more in-depth explanati
 
 * Start Game: This button starts up P2MM; it proceeds to mount the mod onto your Portal 2 installation and then automatically launches Portal 2. We recommend checking out the other options before starting the mod, though.
 
-* Settings: Where the settings for both the launcher and the mod itself are. From versions `2.2.0` and newer, every setting is consolidated into “General Settings”. Here are some of the settings in more detail. Note: These aren’t all the settings you can customize. More on that in [Deeper Configuration of Portal 2: Multiplayer Mod]().
+* Settings: Where the settings for both the launcher and the mod itself are. From versions `2.2.0` and newer, every setting is consolidated into “General Settings”. Here are some of the settings in more detail. Note: These aren’t all the settings you can customize. More on that in [Deeper Configuration of Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#deeper-configuration-of-portal-2-multiplayer-mod).
   * Portal 2 Path: Where your path to Portal 2 is defined for the launcher to use. The launcher should be able to automatically grab the path of your Portal 2 installation (check this [info](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-does-it-say-the-game-path-is-invalid) if not). You can alter this if needed, but if it fails to find your manually set path, it will automatically try to find the right path again.
   * Custom Launch Options (ONLY EXISTS IN `2.2.0`): Used to customize the launch options ran with Portal 2. This option can change the initial starting map and add other launch options. Currently, the Source launch options programmed to run with Portal 2 are `-novid -allowspectators -nosixense +developer 918612 +clear -conclearlog -usercon (Custom-Launch-Options)`. Not all Source launch options work for Portal 2, so use the VDC’s “[Command line options](https://developer.valvesoftware.com/wiki/Command_line_options)” page for reference.
   * Encrypt CVars and SafeGuard: Enable these if you use P2MM for a public server. These encrypt specific console commands that aren’t usually protected by `sv_cheats` or similar. Typically, they are hidden from the autocomplete and used in some instances in menus and Portal 2 maps, but they can be executed by everyone, which can lead to trolling. NOTE: This can break some things as the process done before `2.2.0` isn’t perfect or in a more controlled manner.
@@ -97,11 +102,11 @@ The first one contains many options that allow you to turn many mod features on 
 
 Congrats if you made it this far! Now it’s time for the moment you’ve been waiting for! It’s time to start the Portal 2: Multiplayer Mod! Go ahead and click the “Start Game” button on the main menu, and the mod will automatically mount its files onto Portal 2 and start up the game. You should soon see our custom loading screen as you load into the main coop lobby unless you have changed which map it starts on in the “Custom Launch Options” setting.
 
-Once you’re in the hub, you can now invite your clients. If you followed the [Port Forwarding]() section, you only need to give your public IP to your clients. You can get your public IP from your router’s configuration menu or go to [What Is My IP](https://www.whatismyip.com/) to see your public IP. The clients must connect to your server through the Portal 2 console with `connect (your public IP)`. If you followed the [Networking Tool]() section instead, give your clients the IP assigned to you with the networking tool you are using. The clients must connect to your server through the Portal 2 console with `connect (your assigned IP)`. If everything goes correctly, you should see players joining your P2MM server!
+Once you’re in the hub, you can now invite your clients. If you followed the [Port Forwarding](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#port-forwarding) section, you only need to give your public IP to your clients. You can get your public IP from your router’s configuration menu or go to [What Is My IP](https://www.whatismyip.com/) to see your public IP. The clients must connect to your server through the Portal 2 console with `connect (your public IP)`. If you followed the [Networking Tool](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#networking-tool) section instead, give your clients the IP assigned to you with the networking tool you are using. The clients must connect to your server through the Portal 2 console with `connect (your assigned IP)`. If everything goes correctly, you should see players joining your P2MM server!
 
 <img src="?raw=true" alt="Players Joinning In" width="200"/>
 
-## What to do next:
+## What To Do Next:
 
 Now that you’re in with your clients, what’s there to do in the Portal 2: Multiplayer Mod?
 
@@ -113,16 +118,16 @@ P2MM gives the host and clients access to a range of chat commands that can be e
 
 **Starting The Multiplayer Gameplay:**
 
-Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regular cooperative campaign courses from there. But if you want to do the single-player campaign, you can use the chat command `!spchapter` to select a chapter in the single-player campaign to begin in. You can also use `changelevel` in the Portal 2 console instead to change to a specific map in the single-player campaign or any map in general. Using `changelevel` is also how you play workshop maps and that obscure extra map Valve made as a teaser for the movie *Super 8* (`e1912`). Please look at these FAQ questions for [single-player]() and [workshop]() content for more information.
+Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regular cooperative campaign courses from there. But if you want to do the single-player campaign, you can use the chat command `!spchapter` to select a chapter in the single-player campaign to begin in. You can also use `changelevel` in the Portal 2 console instead to change to a specific map in the single-player campaign or any map in general. Using `changelevel` is also how you play workshop maps and that obscure extra map Valve made as a teaser for the movie *Super 8* (`e1912`). Please look at these FAQ questions for [single-player](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-single-player-maps) and [workshop](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-workshop-maps) content for more information.
 
 <img src="?raw=true" alt="Workshop Map ITMVCoop" width="200"/>
 
 ## Need Help?/Other Information
 
-Please go check out the [FAQ]() if you are having trouble before heading over to the #mod-help forum channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). You can also hang out to talk and see what other stuff we have cooking up. If you find any bugs or issues with the mod, please post an issue post in this GitHub Repository’s [Issue]() section.
+Please go check out the [FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)) if you are having trouble before heading over to the #mod-help forum channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). You can also hang out to talk and see what other stuff we have cooking up. If you find any bugs or issues with the mod, please post an issue post in this GitHub Repository’s [Issue](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/issues) section.
 
 We also plan to have a new instructional setup video for the Portal 2: Multiplayer mod, which will primarily focus on only the latest version of P2MM, `2.2.0`.
 
 Wish to contribute to the Portal 2: Multiplayer Mod? Please go check out our [Contributions] wiki page!
 
-<h1>Hope You Enjoy Playing The Portal 2: Multiplayer Mod! :D</h1>
+# Hope You Enjoy Playing The Portal 2: Multiplayer Mod! :D
