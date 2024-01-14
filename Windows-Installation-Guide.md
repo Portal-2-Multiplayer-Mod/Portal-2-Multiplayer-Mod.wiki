@@ -1,6 +1,8 @@
 # Windows Installation Guide
 
-**Only the host must install the Portal 2: Multiplayer Mod. Portal 2: Multiplayer Mod is only supported on Windows 10 and Windows 11.**
+**Only the host must install the Portal 2: Multiplayer Mod. The Portal 2: Multiplayer Mod for Windows is only supported on 64-bit versions of Windows 10 and Windows 11.**
+
+<img src="Wiki-Images/Windows-Installation-Guide/p2mmwindows.png" alt="P2MM On Windows" width="500"/>
 
 Installing for Windows is as follows:
 
@@ -18,11 +20,11 @@ This guide will break down each step into more detail for you to understand how 
 
 ## Download The Launcher Executable:
 
-Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2MM works only on Windows 10 and 11 systems.
+Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2MM for Windows works only on 64-bit versions of Windows 10 and Windows 11.
 
 If you want to compile or run directly from the source code, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
-<img src="?raw=true" alt="Latest Download Page" width="200"/>
+<img src="Wiki-Images/Windows-Installation-Guide/" alt="Latest Download Page" width="200"/>
 
 ## Setup Network Or Software to Allow Clients To Connect:
 
@@ -34,11 +36,11 @@ Port forwarding is the easiest method but challenging for those who are not expe
 
 Once you’ve found the menu, you must get your local IP. Open Command Prompt by pressing `Win + X` then clicking on “Command Prompt”. A Command Prompt window should now be open. Next, type in `ipconfig` and press enter. Find the network adapter you’re using for your internet connection and get your `IPv4 Address` from that device. An example of this is in the image below.
 
-<img src="?raw=true" alt="ipconfig Example" width="200"/>
+<img src="Wiki-Images/Windows-Installation-Guide/ipconfigexample.png" alt="ipconfig Example" width="500"/>
 
 Take your local IP address and stick it to where you give your local IP address that needs to be port forwarded. The ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP. Below is an example of a port forwarding configuration for P2MM.
 
-<img src="?raw=true" alt="Port Forwarding Config" width="200"/>
+<img src="Wiki-Images/Windows-Installation-Guide/" alt="Port Forwarding Config" width="200"/>
 
 ### Networking Tool:
 
@@ -62,7 +64,7 @@ Once you’ve set up your networking, it’s finally time to start the P2MM laun
 
 If the executable runs, you will be presented with an update dialogue if you’ve never run the mod. Click yes, and the launcher will download the latest ModFiles from the `main` branch of the P2MM repository. If this ever fails, please refer to this [question](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-are-the-modfiles-still-downloading-after-awhilefailed-to-download) in our [FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)). After it has finished you should now be presented with the Portal 2: Multiplayer Mod launcher main menu.
 
-<img src="?raw=true" alt="P2MM Main Menu" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/p2mmmainmenu.png" alt="P2MM Main Menu" width="500"/>
 
 ### **P2MM Menu Breakdown:**
 
@@ -92,11 +94,11 @@ As the Settings menu breakdown mentions, those aren’t the only options you can
 
 If you go deeper into the ModFiles directory, you can find all the files used by Portal 2, which the launcher mounts onto Portal 2. These files are mounted like a `portal2_dlc` folder, which Valve has hardcoded to overwrite any files in a numbered DLC folder below it and the `portal2` folder. Two additional files you can customize are `ModFiles\Portal 2\install_dlc\scripts\vscripts\multiplayermod\config.nut` and `ModFiles\Portal 2\install_dlc\cfg\listenserver.cfg`.
 
-<img src="?raw=true" alt="config.nut Preview 1" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/listenservercfgpreview.png" alt="listenserver.cfg Preview" width="500"/>
 
 The first one contains many options that allow you to turn many mod features on or off, enable debugging options, and allow you to set the music that plays in the coop lobby (`mp_coop_lobby_3`). You can also manually set the Admins if you don’t do it in the launcher. Each config option has comments that go into detail about what it does. The second file is a file that is run every map change and map load. Here, you can type in console commands that you want to run every map change.
 
-<img src="?raw=true" alt="config.nut Preview 2" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="600"/>
 
 ## Starting The Portal 2: Multiplayer Mod and Inviting Players:
 
@@ -104,7 +106,7 @@ Congrats if you made it this far! Now it’s time for the moment you’ve been w
 
 Once you’re in the hub, you can now invite your clients. If you followed the [Port Forwarding](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#port-forwarding) section, you only need to give your public IP to your clients. You can get your public IP from your router’s configuration menu or go to [What Is My IP](https://www.whatismyip.com/) to see your public IP. The clients must connect to your server through the Portal 2 console with `connect (your public IP)`. If you followed the [Networking Tool](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#networking-tool) section instead, give your clients the IP assigned to you with the networking tool you are using. The clients must connect to your server through the Portal 2 console with `connect (your assigned IP)`. If everything goes correctly, you should see players joining your P2MM server!
 
-<img src="?raw=true" alt="Players Joinning In" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/playersjoinnedin.png" alt="Players Joinned In" width="600"/>
 
 ## What To Do Next:
 
@@ -114,13 +116,13 @@ Now that you’re in with your clients, what’s there to do in the Portal 2: Mu
 
 P2MM gives the host and clients access to a range of chat commands that can be executed by typing into chat starting with `!`. To see what commands you can access, type `!help` into the chat (press “T” to access it) and press enter. There will be a list of commands as well as what they do. Type `!help (command name)` if you want info on a specific command. These commands give you control over certain things, from changing your player model color to slapping players across the map to kicking any pesky players giving you trouble. Some of these commands also use targeting parameters, just like Minecraft. “@b” targets all Atlas/Blue team players, “@o” targets all P-Body/Orange/Red team players, and “@s” targets all single-player team players.
 
-<img src="?raw=true" alt="Chat Commands !help" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/chatcommands!help.png" alt="Chat Commands !help" width="500"/>
 
 **Starting The Multiplayer Gameplay:**
 
 Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regular cooperative campaign courses from there. But if you want to do the single-player campaign, you can use the chat command `!spchapter` to select a chapter in the single-player campaign to begin in. You can also use `changelevel` in the Portal 2 console instead to change to a specific map in the single-player campaign or any map in general. Using `changelevel` is also how you play workshop maps and that obscure extra map Valve made as a teaser for the movie *Super 8* (`e1912`). Please look at these FAQ questions for [single-player](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-single-player-maps) and [workshop](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-workshop-maps) content for more information.
 
-<img src="?raw=true" alt="Workshop Map ITMVCoop" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/workshopmapitmvcoop.png" alt="Workshop Map ITMVCoop" width="600"/>
 
 ## Need Help?/Other Information
 

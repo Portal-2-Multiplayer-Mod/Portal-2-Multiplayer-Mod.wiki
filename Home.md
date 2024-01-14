@@ -24,7 +24,7 @@ WIP!!! THEY ARE NOT DONE! USE THE [STEAM GUIDE](https://steamcommunity.com/share
 
 WIP
 
-These guides are for systems that aren't officially supported but are there if you want to try because somebody else managed to get it to work. We will not help you out if you want help with these unofficially supported systems.
+These guides are for systems that aren't officially supported but are there if you want to try because somebody else managed to get it to work. We have not tested these systems out ourselves. We will not help you out if you want help with these unofficially supported systems.
 
 * **[MacOS Installtion Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/MacOS-Installation-Guide)** 0% Complete
 
