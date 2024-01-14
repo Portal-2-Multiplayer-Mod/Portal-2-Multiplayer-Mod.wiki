@@ -14,7 +14,7 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 WIP!!! THEY ARE NOT DONE! USE THE [STEAM GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=2458260280) IN THE MEANTIME!
 
-* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)** 90% Complete
+* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)** 95% Complete
 
 * **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 0% Complete
 

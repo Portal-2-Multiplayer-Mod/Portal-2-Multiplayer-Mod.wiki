@@ -2,7 +2,7 @@
 
 **Only the host must install the Portal 2: Multiplayer Mod. The Portal 2: Multiplayer Mod for Windows is only supported on 64-bit versions of Windows 10 and Windows 11.**
 
-<img src="Wiki-Images/Windows-Installation-Guide/p2mmwindows.png" alt="P2MM On Windows" width="500"/>
+<img src="Wiki-Images/Windows-Installation-Guide/p2mmwindows.png" alt="P2MM On Windows" width="600"/>
 
 Installing for Windows is as follows:
 
@@ -94,11 +94,11 @@ As the Settings menu breakdown mentions, those aren’t the only options you can
 
 If you go deeper into the ModFiles directory, you can find all the files used by Portal 2, which the launcher mounts onto Portal 2. These files are mounted like a `portal2_dlc` folder, which Valve has hardcoded to overwrite any files in a numbered DLC folder below it and the `portal2` folder. Two additional files you can customize are `ModFiles\Portal 2\install_dlc\scripts\vscripts\multiplayermod\config.nut` and `ModFiles\Portal 2\install_dlc\cfg\listenserver.cfg`.
 
-<img src="Wiki-Images/General-Installation-Guide-Photos/listenservercfgpreview.png" alt="listenserver.cfg Preview" width="500"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/listenservercfgpreview.png" alt="listenserver.cfg Preview" width="700"/>
 
 The first one contains many options that allow you to turn many mod features on or off, enable debugging options, and allow you to set the music that plays in the coop lobby (`mp_coop_lobby_3`). You can also manually set the Admins if you don’t do it in the launcher. Each config option has comments that go into detail about what it does. The second file is a file that is run every map change and map load. Here, you can type in console commands that you want to run every map change.
 
-<img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="600"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="700"/>
 
 ## Starting The Portal 2: Multiplayer Mod and Inviting Players:
 
