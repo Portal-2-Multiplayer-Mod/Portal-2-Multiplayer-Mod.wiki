@@ -19,7 +19,7 @@ For those who are having problems with a No Steam Logon error, this is something
 
 - Certain Linux Distributions Won't Run:
 
-Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher not the `.AppImage` due to how the compiled `.sh` fails to access certain system library files among other issues. Ubuntu has been one of these distrobutions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. For now AppImages are only going to be for `2.2.0`.
+Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher not the `.AppImage` due to how the compiled `.sh` fails to access certain system library files among other issues. Ubuntu has been one of these distributions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. The only flaw though is that we need to two separate ones available for both ARM and non-ARM systems For now AppImages are only going to be for releases `2.2.0` and newer.
 
 - Portal 2 Installed On A Different Drive For Windows Systems:
 

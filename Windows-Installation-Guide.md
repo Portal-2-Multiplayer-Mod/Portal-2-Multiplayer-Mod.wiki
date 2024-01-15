@@ -2,7 +2,7 @@
 
 **Only the host must install the Portal 2: Multiplayer Mod. The Portal 2: Multiplayer Mod for Windows is only supported on 64-bit versions of Windows 10 and Windows 11.**
 
-<img src="Wiki-Images/Windows-Installation-Guide/p2mmwindows.png" alt="P2MM On Windows" width="600"/>
+<img src="Wiki-Images/Windows-Installation-Guide/p2mmwindows.png" alt="P2MM Windows" width="600"/>
 
 Installing for Windows is as follows:
 
@@ -16,7 +16,7 @@ After Installation Information:
 * [What To Do Next](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#what-to-do-next)
 * [Need Help?/Other Information](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#need-helpother-information)
 
-This guide will break down each step into more detail for you to understand how to set up and use the mod. You should get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version. This guide will still be tailored to the 2.0 series, but getting the most recent release is still recommended. The Portal 2: Multiplayer Mod will be refered also as P2MM in this guide.
+This guide will break down each step into more detail for you to understand how to set up and use the mod. You should get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version. This guide will still be tailored to the 2.0 series, but getting the most recent release is still recommended. The Portal 2: Multiplayer Mod will be referred also as P2MM in this guide.
 
 ## Download The Launcher Executable:
 
@@ -34,7 +34,7 @@ Before starting the launcher, you should set up your network to allow clients to
 
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router’s model with “port forwarding” should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router’s configuration menu.
 
-Once you’ve found the menu, you must get your local IP. Open Command Prompt by pressing `Win + X` then clicking on “Command Prompt”. A Command Prompt window should now be open. Next, type in `ipconfig` and press enter. Find the network adapter you’re using for your internet connection and get your `IPv4 Address` from that device. An example of this is in the image below.
+Once you’ve found the menu, you must get your local IPv4 address. Open Command Prompt by pressing `Win + X` then clicking on “Command Prompt”. A Command Prompt window should now be open. Next, type in `ipconfig` and press enter. Find the network adapter you’re using for your internet connection and get your `IPv4 Address` from that device. An example of this is in the image below.
 
 <img src="Wiki-Images/Windows-Installation-Guide/ipconfigexample.png" alt="ipconfig Example" width="500"/>
 
@@ -44,7 +44,7 @@ Take your local IP address and stick it to where you give your local IP address 
 
 ### Networking Tool:
 
-Hamachi, Radmin VPN, and playit.gg are some networking tools we recommend that can help simplify this process if you do not know how, don’t have the will, or are uncomfortable opening your router port for people to connect. We won’t involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
+Hamachi, Radmin VPN, and playit.gg are some networking tools for Windows we recommend that can help simplify this process if you do not know how, don’t have the will, or are uncomfortable opening your router port for people to connect. We won’t involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
 
 **Pros and Cons With Each Recommended Networking Tool:**
 
@@ -90,7 +90,7 @@ Here is a breakdown of the P2MM launcher main menu and a more in-depth explanati
 
 ### **Deeper Configuration of Portal 2: Multiplayer Mod**
 
-As the Settings menu breakdown mentions, those aren’t the only options you can customize. There are two additional files in the ModFiles directory, which are located in `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. This assumes you said “Yes” to the update prompt when starting the launcher. If not, press the “Update” main menu button to download the ModFiles.
+As the Settings menu breakdown mentions, those aren’t the only options you can customize. There are two additional files in the ModFiles directory, which are located in `C:\Users\(current user)\Documents\p2mm`. This assumes you said “Yes” to the update prompt when starting the launcher. If not, press the “Update” main menu button to download the ModFiles.
 
 If you go deeper into the ModFiles directory, you can find all the files used by Portal 2, which the launcher mounts onto Portal 2. These files are mounted like a `portal2_dlc` folder, which Valve has hardcoded to overwrite any files in a numbered DLC folder below it and the `portal2` folder. Two additional files you can customize are `ModFiles\Portal 2\install_dlc\scripts\vscripts\multiplayermod\config.nut` and `ModFiles\Portal 2\install_dlc\cfg\listenserver.cfg`.
 
