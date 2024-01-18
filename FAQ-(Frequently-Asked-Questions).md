@@ -1,33 +1,37 @@
 # Welcome to our FAQ (Frequently Asked Questions) page!
 
-Please check out this wiki page before asking for help in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!
+***Please check out this wiki page before asking for help in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!***
 
 <img src="Wiki-Images/FAQ/itworks.png" alt="It Works :D" width="200"/>
 
 **FAQ Categories:**
 
-- [Current Issues With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#current-issues)
-- [Setting Up P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#setting-up-p2mm)
-- [Interacting With P2MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
+- [Current Issues With P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#current-issues)
+- [Setting Up P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#setting-up-p2mm)
+- [Interacting With P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
 - [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
 
-## Current Issues With P2MM:
+## Current Issues With P2:MM:
 
-- Steam No Login:
+### Steam No Login:
 
-For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with the mod. But it could also be something else with the mod causing the error. We'll continue to investigate it as we approach the `2.2.0` release of P2MM.
+For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with all multiplayer sessions with Portal 2. It could though be something with P2:MM so we'll continue to investigate it as we approach the `2.2.0` release of P2:MM.
 
-- Certain Linux Distributions Won't Run:
+### Certain Linux Distributions Won't Run:
 
 Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher not the `.AppImage` due to how the compiled `.sh` fails to access certain system library files among other issues. Ubuntu has been one of these distributions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. The only flaw though is that we need to two separate ones available for both ARM and non-ARM systems For now AppImages are only going to be for releases `2.2.0` and newer.
 
-- Portal 2 Installed On A Different Drive For Windows Systems:
+### Portal 2 Installed On A Different Drive For Windows Systems:
 
 In older versions of the launcher for Windows systems, checks for Portal 2 installed on a different drive were not done correctly, causing the mod not to be mounted correctly. Sometime though this has been that it couldn't find the path correctly and that it manually needs to be defined. The simplest solution would be to move your Portal 2 installation to your main `C:` drive. A tacky solution if you don't want to move your installation would be to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`\ModFiles\Portal 2\install_dlc\(these files)`) into the `portal2_dlc` folder. From there you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +developer 918612 +clear +map mp_coop_lobby_3` (see image below) then manually start the game through Steam. This manual setup should work. If not, we recommend using the beta `finalcleanup` branch as this issue should be resolved for future version `2.2.0`, figuring out how to move your Portal 2 installation, or simply waiting for the full `2.2.0` release.
 
 <img src="Wiki-Images/FAQ/steamlaunchoptions.png" alt="Steam Launch Options" width="600"/>
 
-## Setting Up P2MM:
+### (`2.2.0` AND NEWER ONLY) Starting AppImage First Time Using Steam:
+
+Small issue that would only occur if you're setting up the launcher on Steam Deck. If you're not a native English speaker or prefer to use a language the launcher supports (Español, Français, Polski, Português (Brasil), 简体中文 (Simplified Chinese), and 繁體中文 (Traditional Chinese)), start the launcher through normal means and not through Steam, this will allow the launcher to grab your systems locale. For some reason running through Steam blocks this, so we've set the launcher to default to English if it can't get the systems locale.
+
+## Setting Up P2:MM:
 
 ### **Q: Does everyone need the mod installed?**
 
@@ -35,11 +39,11 @@ A: No, only the host needs the mod installed for others to connect.
 
 ### **Q: Can players join hosts with other Portal 2 mods installed or loaded?**
 
-A: It's recommended for players to join using vanilla Portal 2, but other players can have mods like [SAR](https://github.com/p2sr/SourceAutoRecord) (Source Auto Record) installed and be able to join. Other mods on the host machine that aren't SAR might cause P2MM to be unstable or interfere with its operations, so it is recommended that you disable them before running the mod.
+A: It's recommended for players to join using vanilla Portal 2, but other players can have mods like [SAR](https://github.com/p2sr/SourceAutoRecord) (Source Auto Record) installed and be able to join. Other mods on the host machine that aren't SAR might cause P2:MM to be unstable or interfere with its operations, so it is recommended that you disable them before running the mod.
 
 ### **Q: WHY IS MY COMPUTER SAYING THIS IS A VIRUS!?!?!?!?!?**
 
-A: We do not have a proper executable certificate because we all are broke, so the `.exe` version of the launcher will be flagged as a virus. You should make an exception if your computer still won't let you run the `.exe`. If you're still skeptical, you can always look at the source code for P2MM in our [GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod).
+A: We do not have a proper executable certificate because we all are broke, so the `.exe` version of the launcher will be flagged as a virus. You should make an exception if your computer still won't let you run the `.exe`. If you're still skeptical, you can always look at the source code for P2:MM in our [GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod).
 
 ### **Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
 
@@ -71,13 +75,13 @@ The ports used by Portal 2 are `27015` and `27016`, the protocol that should be 
 
 ### **Q: I'm getting a partner disconnect message and a bunch of text on the top-left corner of my screen when I load into Portal 2!**
 
-A: This means the launcher didn't load the mod onto Portal 2 correctly. Quit the game and press `Update`. If it asks you if you want to update, press `Yes`. If not, close the launcher and go to the local directory where the P2MM launcher holds its files. `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. Remove the p2mm folder, then open the launcher again. You must correct any settings you've changed again, as they will be reset. Try relaunching the mod. If it doesn't work, make a mod-help post on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
+A: This means the launcher didn't load the mod onto Portal 2 correctly. Quit the game and press `Update`. If it asks you if you want to update, press `Yes`. If not, close the launcher and go to the local directory where the P2:MM launcher holds its files. `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. Remove the p2mm folder, then open the launcher again. You must correct any settings you've changed again, as they will be reset. Try relaunching the mod. If it doesn't work, make a mod-help post on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
 
 ### **Q: Nobody can join. They keep getting the error "Connection to game server failed"!**
 
 A: This means you misconfigured the port forwarding, or something else is blocking the connection to your play session. Ensure the port is correctly set in the port forwarding settings of your router. If you are using Hamachi, Radmin VPN, playit.gg, ngrok, or anything else, ensure they are configured correctly. The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
 
-## **Interacting With P2MM:**
+## **Interacting With P2:MM:**
 
 ### **Q: Does SAR (Source Auto Record) work?**
 
@@ -95,7 +99,7 @@ A: This is intentional. For the mod to patch into the single-player maps to allo
 
 A: Single-player maps can be started in two ways in the main coop lobby (`mp_coop_lobby_3`). You can use the chat command `!spchapter (chapter number here)` or the Portal 2 console command `changelevel`. For `changelevel`, you need to know the exact name of the map file. If you use `maps *` in the console, it will display a complete list of available maps. Those with `sp_a` are the official Portal 2 campaign maps. Here is a [link](https://wiki.portal2.sr/List_of_Singleplayer_maps) to the Portal 2 Speedrunning Wiki showing which of the 62 single-player maps are which. We only support those single-player maps. Any other from mods, the workshop, or other sources will either not work or be broken. Any supported single-player maps will be in the #community-maps channel on our [Discord server](https://discord.com/invite/kW3nG6GKpF).
 
-<img src="Wiki-Images/FAQ/singleplayermapbutp2mm.png" alt="Single-player Map But P2MM" width="500"/>
+<img src="Wiki-Images/FAQ/singleplayermapbutp2mm.png" alt="Single-player Map But P2:MM" width="500"/>
 
 ### **Q: How do I play workshop maps?**
 
@@ -109,7 +113,7 @@ A: At the moment, no, but we might add support for it in the future. Some multip
 
 ### **Q: Can I have both split-screen and have the mod run simultaneously?**
 
-A: To start a session with split-screen, you must begin in the P2MM launcher. You can also do this from the Portal 2 main menu if you've already loaded the mod.
+A: To start a session with split-screen, you must begin in the P2:MM launcher. You can also do this from the Portal 2 main menu if you've already loaded the mod.
 
 If in the launcher, go to the launcher's settings, "Portal 2 Config", then "Custom Launch Options", and change the default `+map mp_coop_lobby_3` to `+ss_map mp_coop_lobby_3`. The `ss` part stands for split-screen. Start the mod, and you should be playing the mod in split-screen mode.
 
@@ -125,13 +129,13 @@ Do note that not everything might work as intended. The split screen user's user
 
 ## **In-Game Issues:**
 
-### **Q: Can I get achievement in P2MM?**
+### **Q: Can I get achievement in P2:MM?**
 
-A: No, you can't get achievements in P2MM due to how we perform specific actions in P2MM. We hope to remove this problem in the future and allow players to get achievement progress. Coop campaign progress is another issue we have also have that is influenced by `sv_cheats`. Read below for more info on that.
+A: No, you can't get achievements in P2:MM due to how we perform specific actions in P2:MM. We hope to remove this problem in the future and allow players to get achievement progress. Coop campaign progress is another issue we have also have that is influenced by `sv_cheats`. Read below for more info on that.
 
 ### **Q: Why has some of my coop save progress reset or glitched out?**
 
-A: P2MM can cause some weirdness with your cooperative saves. Since saves for coop are an internal system of Portal 2, we can't control how saving works. Because of how we use sv_cheats (as mentioned above) to perform specific actions, this also contributes to some save weirdness. It's also been determined in cases where the game fails to connect to Steam servers to check for coop save data and load it causing progress to start back at zero until the user reconnects. We will make future efforts to make save progress more stable and allow you to save progress.
+A: P2:MM can cause some weirdness with your cooperative saves. Since saves for coop are an internal system of Portal 2, we can't control how saving works. Because of how we use sv_cheats (as mentioned above) to perform specific actions, this also contributes to some save weirdness. It's also been determined in cases where the game fails to connect to Steam servers to check for coop save data and load it causing progress to start back at zero until the user reconnects. We will make future efforts to make save progress more stable and allow you to save progress.
 
 ### **Q: I'm noticing player models sometimes T-Posing. What's that about?**
 
@@ -141,4 +145,4 @@ A: We don't know precisely what the issue with that is. Changing the level or re
 
 ### **Q: People are disconnecting because they don't have a workshop map?**
 
-A: This is a current limitation with P2MM, and why, in the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF), we ask for all users to have the map pre-downloaded the workshop map and restart Portal 2 before switching to the workshop map.
+A: This is a current limitation with P2:MM, and why, in the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF), we ask for all users to have the map pre-downloaded the workshop map and restart Portal 2 before switching to the workshop map.

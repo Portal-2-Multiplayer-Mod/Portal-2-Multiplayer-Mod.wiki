@@ -4,7 +4,7 @@
 
 Here, you can find the installation guides, contribution guide, and FAQ for the Portal 2: Multiplayer Mode 2.0 series. Well, rest assured you've come to the right place!
 
-***NOTE: This wiki covers only the 2.0 series of the Portal 2: Multiplayer Mod. If you are looking for the 3.0 series wiki (that has yet to exist, so there is nothing there now), it will be over in the [P2MM: Entanglement repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-Entanglement).***
+***NOTE: This wiki covers only the 2.0 series of the Portal 2: Multiplayer Mod. If you are looking for the 3.0 series wiki (that has yet to exist, so there is nothing there now), it will be over in the [P2:MM: Entanglement repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-Entanglement).***
 
 ## Guides/Resources
 
@@ -18,7 +18,7 @@ WIP!!! THEY ARE NOT DONE! USE THE [STEAM GUIDE](https://steamcommunity.com/share
 
 * **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 95% Complete
 
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 0% Complete
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 90% Complete
 
 **Unofficially Supported System Installation Guides:**
 
@@ -31,6 +31,8 @@ These guides are for systems that aren't officially supported but are there if y
 **Resources:**
 
 * **[Contributions Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide)** 0% Completed
+
+* **[P2:MM Discord Server](https://discord.com/invite/kW3nG6GKpF)**
 
 * **[GitHub Repository](https://github.com/Portal-2-Multiplayer-Mod/Portal2-Multiplayer-Mod)**
 
