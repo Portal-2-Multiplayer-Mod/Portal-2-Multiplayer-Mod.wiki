@@ -12,13 +12,11 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 **Installation Guides:**
 
-WIP!!! THEY ARE NOT DONE! USE THE [STEAM GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=2458260280) IN THE MEANTIME!
+* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)**
 
-* **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)** 95% Complete
+* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 99% Complete (Useable just missing one image)
 
-* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 95% Complete
-
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 80% Complete
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 90% Complete (Although mostly usable, Gaming Mode stuff has not been completed)
 
 **Unofficially Supported System Installation Guides:**
 

@@ -30,7 +30,7 @@ Now it's time to get the launcher, download the launcher [here](https://github.c
 
 If you want to compile or run directly from the source code instead, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
-<img src="Wiki-Images/General-Installation-Guide-Photos/" alt="Latest Download Page" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/latestdownloadpage.png" alt="Latest Download Page" width="600"/>
 
 ## Setup Network Or Software to Allow Clients To Connect:
 
@@ -46,7 +46,7 @@ Once you’ve found the menu, you must get your local IPv4 address. There are mu
 
 Take your local IP address and stick it in where you give your local IP address that needs to be port forwarded. The ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP. Below is an example of a port forwarding configuration for P2:MM.
 
-<img src="Wiki-Images/General-Installation-Guide-Photos/" alt="Port Forwarding Config" width="200"/>
+<img src="Wiki-Images/General-Installation-Guide-Photos/portforwardconfig.png" alt="Port Forwarding Config" width="500"/>
 
 ### Networking Tool:
 
