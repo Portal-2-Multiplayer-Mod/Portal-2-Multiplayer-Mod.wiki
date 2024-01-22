@@ -22,7 +22,7 @@ This guide will break down each step into more detail for you to understand how 
 
 First things first, you need to go into Desktop Mode on your Steam Deck. Open up the Steam menu by pressing the Steam button on your Steam Deck, select "Power", then select "Switch to Desktop". You will now be transported to the KDE X11 desktop environment.
 
-You will need to have `xclip` both `wl-clipboard` installed if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Why both is because the Steam Deck's Desktop mode is a KDE X11 environment but Gaming Mode is built off of gamescope which is Valve's own made compatibility tool ported from steamcompmgr, its essentially XWayland. While gamscope is designed to handle both X11 and Wayland calls, they are both installed as a just in case measure.
+You will need to have `xclip` both `wl-clipboard` installed if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Why both is because the Steam Deck's Desktop mode is a KDE X11 environment but Gaming Mode is built off of gamescope which is Valve's own made compatibility tool ported from steamcompmgr, its essentially XWayland. While gamescope is designed to handle both X11 and Wayland calls, they are both installed as a just in case measure.
 
 Open SteamOS's terminal Konsole and make sure you have a password set with `passwd`, set the password if necessary. Before you can install `xclip` and `wl-clipboard`, you need to disable SteamOS's read-only flag with `sudo steamos-readonly disable`, give the password you set with `passwd` when prompted. Install xclip and wl-clipboard using `sudo pacman -S xclip wl-clipboard`, say yes to installation when prompted.
 
