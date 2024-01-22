@@ -20,11 +20,11 @@ This guide will break down each step into more detail for you to understand how 
 
 ## Download The Launcher Executable and xclip/wl-clipboard Through Pacman:
 
-(OPTIONAL For `2.2.0` and newer, ignore if `2.1` and older) It is recommended to have xclip if you're using X11 or wl-clipboard if you're using Wayland if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Open your distributions terminal and install xclip if X11 or wl-clipboard if Wayland using your systems package manager. The copy paste system we used before was with `pyinstaller`, but this didn't have full compatibility with certain distributions. With a little digging it turns out all `pyinstaller` does for Linux systems is try running the copy paste operations with xclip/wl-clipboard using system command calls. If it doesn't have it installed then it looks for other Linux packages or python packages which handle the copy paste operations. Because of the mixed compatibility and because we didn't want to import/pack a python module we weren't going to directly use, we decided its best for the user to simply have xclip/wl-clipboard installed and the launcher would make the appropriate system calls.
+(OPTIONAL For `2.2.0` and newer, ignore if `2.1` and older) It is recommended to have installed `xclip` if you're using X11 or `wl-clipboard` if you're using Wayland if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Open your distributions terminal and install `xclip` if X11 or `wl-clipboard` if Wayland using your systems package manager. The copy paste system we used before was with `pyperclip`, but this didn't have full compatibility with certain distributions. With a little digging it turns out all `pyperclip` does for Linux systems is try running the copy paste operations with `xclip/wl-clipboard` using OS command calls. If it doesn't have it installed then it looks for other Linux packages or python packages which handle the copy paste operations. Because of the mixed compatibility and because we didn't want to import/pack a python module we weren't going to directly use, we decided its best for the user to simply have `xclip/wl-clipboard` installed and the launcher would make the appropriate OS command calls.
 
 Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Linux system. Release `2.2.0` and newer will use the new `.AppImage` executable type which we recommend compared to older `.sh` executables. `.sh` executables work but have had varied support among distributions so we recommend using the `.AppImage` executables instead.
 
-If you want to compile or run directly from the source code, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
+If you want to compile or run directly from the source code instead, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/" alt="Latest Download Page" width="200"/>
 
@@ -122,6 +122,28 @@ P2:MM gives the host and clients access to a range of chat commands that can be 
 Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regular cooperative campaign courses from there. But if you want to do the single-player campaign, you can use the chat command `!spchapter` to select a chapter in the single-player campaign to begin in. You can also use `changelevel` in the Portal 2 console instead to change to a specific map in the single-player campaign or any map in general. Using `changelevel` is also how you play workshop maps and that obscure extra map Valve made as a teaser for the movie *Super 8* (`e1912`). Please look at these FAQ questions for [single-player](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-single-player-maps) and [workshop](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-workshop-maps) content for more information.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/workshopmapitmvcoop.png" alt="Workshop Map ITMVCoop" width="600"/>
+
+## Optional Steam Art:
+
+If you ever decide to add the launcher as a Non-Steam game on Steam in order to execute it from there, you'll most likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork, there are six backgrounds but only one is shown.
+
+[Grid Vertical](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png) Thank you Simmyono on Discord for this!
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png?raw=true" alt="Grid Vertical" width="200"/>
+
+[Grid Horizontal](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png)
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png?raw=true" alt="Grid Horizontal" width="400"/>
+
+[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png)
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png?raw=true" alt="Background 1" width="600"/>
+
+[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png) Logo Located At Bottom Left Of The Background And Icon Shown In Game List, Changing The Icon In Steam Doesn't Effect The Icon Of The Launcher
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png?raw=true" alt="Logo/Icon" width="200"/>
+
+You can view all our artwork assets in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART) on GitHub.
 
 ## Need Help?/Other Information
 

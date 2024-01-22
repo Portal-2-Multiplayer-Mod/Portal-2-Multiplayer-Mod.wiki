@@ -22,7 +22,7 @@ This guide will break down each step into more detail for you to understand how 
 
 Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2:MM for Windows works only on 64-bit versions of Windows 10 and Windows 11.
 
-If you want to compile or run directly from the source code, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
+If you want to compile or run directly from the source code instead, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
 <img src="Wiki-Images/Windows-Installation-Guide/" alt="Latest Download Page" width="200"/>
 
@@ -123,6 +123,28 @@ P2:MM gives the host and clients access to a range of chat commands that can be 
 Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regular cooperative campaign courses from there. But if you want to do the single-player campaign, you can use the chat command `!spchapter` to select a chapter in the single-player campaign to begin in. You can also use `changelevel` in the Portal 2 console instead to change to a specific map in the single-player campaign or any map in general. Using `changelevel` is also how you play workshop maps and that obscure extra map Valve made as a teaser for the movie *Super 8* (`e1912`). Please look at these FAQ questions for [single-player](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-single-player-maps) and [workshop](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-how-do-i-play-workshop-maps) content for more information.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/workshopmapitmvcoop.png" alt="Workshop Map ITMVCoop" width="600"/>
+
+## Optional Steam Art:
+
+If you ever decide to add the launcher as a Non-Steam game on Steam in order to execute it from there, you'll most likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork, there are six backgrounds but only one is shown.
+
+[Grid Vertical](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png) Thank you Simmyono on Discord for this!
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png?raw=true" alt="Grid Vertical" width="200"/>
+
+[Grid Horizontal](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png)
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png?raw=true" alt="Grid Horizontal" width="400"/>
+
+[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png)
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png?raw=true" alt="Background 1" width="600"/>
+
+[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png)
+
+<img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png?raw=true" alt="Logo/Icon" width="200"/>
+
+You can view all our artwork assets in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART) on GitHub.
 
 ## Need Help?/Other Information
 
