@@ -61,7 +61,7 @@ A: The ModFiles are around 13 MB, so this shouldn't be too long of a download. T
 
 ### **Q: Why does it say the game path is invalid?**
 
-A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. [There is currently a issue with Windows having Portal 2 installed onto another drive, check out this issue.](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#current-issues-with-p2mm) If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting or manually typing it.
+A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. There is currently a issue with Windows having Portal 2 installed onto another drive, please check out this [issue](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#portal-2-installed-on-a-different-drive-for-windows-systems) for more information. If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting or manually typing it.
 
 <img src="Wiki-Images/FAQ/fetchpathprompt.png" alt="Fetch Path Prompt" width="500"/>
 
