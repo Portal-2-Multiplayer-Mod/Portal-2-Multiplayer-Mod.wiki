@@ -63,7 +63,7 @@ Hamachi and playit.gg are some networking tools for Steam Deck we recommend that
 
 ## Running the Launcher and Configuring The Portal 2: Multiplayer Mod:
 
-Once you’ve set up your networking, you will need to add the P2:MM AppImage to Steam, that way you can play the mod in Gaming Mode. Simply open up Steam and add the executable as a Non-Steam Game. Once that's done you should double click the `.AppImage` to start up the launcher, it will ask to give permissions to execute. If double clicking doesn't work you need to `chmod` the launcher executable with `chmod a+x` in Konsole. You might have to also execute the launcher using Konsole using  `./p2mm-#-x86_64.AppImage` (# being the version number). So why not execute it through Steam if you've just added it there? [Here's the answer to that in the FAQ.]()
+Once you’ve set up your networking, you will need to add the P2:MM AppImage to Steam, that way you can play the mod in Gaming Mode. Simply open up Steam and add the executable as a Non-Steam Game. Once that's done you should double click the `.AppImage` to start up the launcher, it will ask to give permissions to execute. If double clicking doesn't work you need to `chmod` the launcher executable with `chmod a+x` in Konsole. You might have to also execute the launcher using Konsole using  `./p2mm-#-x86_64.AppImage` (# being the version number). So why not execute it through Steam if you've just added it there? [Here's the answer to that in the FAQ.](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#220-and-newer-only-starting-appimage-first-time-using-steam)
 
 If the executable runs, you will be presented with an update dialogue if you’ve never run the mod. Click yes, and the launcher will download the latest ModFiles from the `main` branch of the P2:MM repository. If this ever fails, please refer to this [question](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-are-the-modfiles-still-downloading-after-awhilefailed-to-download) in our FAQ. After it has finished you should now be presented with the Portal 2: Multiplayer Mod launcher main menu.
 
@@ -106,7 +106,7 @@ The first one contains many options that allow you to turn many mod features on 
 
 Congrats if you made it this far! Nex you need to decide whether you are going to play the mod in Gaming Mode or Desktop Mode. Both unfortunately don't work equally due to how Valve setup the Steam Decks control scheme for Desktop Mode. Using a keyboard and mouse in Desktop Mode works, but the Steam Decks buttons won't work properly for input prompts and sometimes basic menu navigation. In Gaming Mode, we have made specific GUI and setup controls to be accommodated if using the Steam Deck as a handheld instead of using keyboard and mouse, although you still can use a keyboard and mouse in Gaming Mode.
 
-If you plan to use P2:MM in just Desktop Mode or Gaming Mode with keyboard and mouse, then you are free to skip this. But if you also want to use it in Gaming Mode, you will need to use our controller config for 
+If you plan to use P2:MM in just Desktop Mode or Gaming Mode with keyboard and mouse, then you are free to skip this. But if you also want to use it in Gaming Mode, you will need to use our controller config for
 
 >Get steam deck config done
 
@@ -162,6 +162,6 @@ Please go check out the [FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal
 
 We also plan to have a new instructional setup video for the Portal 2: Multiplayer mod, which will primarily focus on only the latest version of P2:MM, `2.2.0`, and also goes over the specific Steam Deck setup steps.
 
-Wish to contribute to the Portal 2: Multiplayer Mod? Please go check out our [Contributions]() wiki page!
+Wish to contribute to the Portal 2: Multiplayer Mod? Please go check out our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki page!
 
 # Hope You Enjoy Playing The Portal 2: Multiplayer Mod! :D
