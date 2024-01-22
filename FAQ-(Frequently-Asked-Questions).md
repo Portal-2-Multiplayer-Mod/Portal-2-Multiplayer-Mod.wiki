@@ -15,21 +15,21 @@
 
 ### Steam No Login:
 
-For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with all multiplayer sessions with Portal 2. It could though be something with P2:MM so we'll continue to investigate it as we approach the `2.2.0` release of P2:MM.
+For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with all multiplayer sessions with Portal 2. It could be something with P2:MM, so we'll continue to investigate it as we approach the `2.2.0` release of P2:MM.
 
 ### Certain Linux Distributions Won't Run:
 
-Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher not the `.AppImage` due to how the compiled `.sh` fails to access certain system library files among other issues. Ubuntu has been one of these distributions that seems to be causing the most issues. Our solution to this has been to change to using AppImages instead of using the `.sh` files that `pyinstaller` produces. The only flaw though is that we need to two separate ones available for both ARM and non-ARM systems For now AppImages are only going to be for releases `2.2.0` and newer.
+Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher, not the `.AppImage`, due to how the compiled `.sh` fails to access specific system library files, among other issues. Ubuntu has been one of these distributions that is causing the most problems. Our solution has been to use AppImages instead of the `.sh` files that `pyinstaller` produces. The only flaw is that we need two separate AppImages for ARM and non-ARM systems. AppImages will only be for releases `2.2.0` and newer.
 
 ### Portal 2 Installed On A Different Drive For Windows Systems:
 
-In older versions of the launcher for Windows systems, checks for Portal 2 installed on a different drive were not done correctly, causing the mod not to be mounted correctly. Sometime though this has been that it couldn't find the path correctly and that it manually needs to be defined. The simplest solution would be to move your Portal 2 installation to your main `C:` drive. A tacky solution if you don't want to move your installation would be to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`\ModFiles\Portal 2\install_dlc\(these files)`) into the `portal2_dlc` folder. From there you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +developer 918612 +clear +map mp_coop_lobby_3` (see image below) then manually start the game through Steam. This manual setup should work. If not, we recommend using the beta `finalcleanup` branch as this issue should be resolved for future version `2.2.0`, figuring out how to move your Portal 2 installation, or simply waiting for the full `2.2.0` release.
+In older versions of the launcher for Windows systems, checks for Portal 2 installed on a different drive were not done correctly, causing the mod not to be mounted correctly. Sometimes, it can't find the path correctly and needs to be manually defined. The simplest solution would be to specify the path manually, but if that doesn't work, then it's also easy to move your Portal 2 installation to your main `C:` drive. A tacky solution if you don't want to transfer your installation or can't due to lack of disk space is to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`\ModFiles\Portal 2\install_dlc\(these files)`) into the `portal2_dlc` folder. From there, you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +developer 918612 +clear +map mp_coop_lobby_3` (see image below), then manually start the game through Steam. This manual setup should work. If not, we recommend using the beta `finalcleanup` branch as this issue should be resolved for future version `2.2.0`, figuring out how to move your Portal 2 installation, or simply waiting for the full `2.2.0` release.
 
 <img src="Wiki-Images/FAQ/steamlaunchoptions.png" alt="Steam Launch Options" width="600"/>
 
 ### (`2.2.0` AND NEWER ONLY) Starting AppImage First Time Using Steam:
 
-Small issue that would only occur if you're setting up the launcher on Steam Deck. If you're not a native English speaker or prefer to use a language the launcher supports (Español, Français, Polski, Português (Brasil), 简体中文 (Simplified Chinese), and 繁體中文 (Traditional Chinese)), start the launcher through normal means and not through Steam, this will allow the launcher to grab your systems locale. For some reason running through Steam blocks this, so we've set the launcher to default to English if it can't get the systems locale.
+A minor issue that would only occur if you're setting up the AppImage version of the launcher to run it in Steam, adding it as a Non-Steam game, but it's also your first time launching it. Suppose you're not a native English speaker or prefer to use a language the launcher supports (Español, Français, Polski, Português (Brasil), 简体中文 (Simplified Chinese), and 繁體中文 (Traditional Chinese)), start the launcher through normal means and not through Steam. Launching this way will allow the launcher to grab your system's locale and set it in the config for the next launch. For some reason, running through Steam blocks this, so we've programmed the launcher to default to English if it can't get the system's locale.
 
 ## Setting Up P2:MM:
 
@@ -47,21 +47,21 @@ A: We do not have a proper executable certificate because we all are broke, so t
 
 ### **Q: Why isn't the executable of the Linux `.sh`/`.AppImage` launcher letting me execute it?**
 
-A: There are two reasons for this; one is that you've not given the executable permission to run. Or, only if you're using the AppImage, you do not have FUSE installed.
+A: There are two reasons for this. Only if you're using the AppImage, you do not have FUSE installed, or you've not given the executable permission to run.
 
-FUSE needs to be installed to run AppImages. Some distributions for some reason don't have it installed by default. Information for installing FUSE on your distribution can be found here [AppImageKit's Wiki](https://github.com/AppImage/AppImageKit/wiki/FUSE)
+FUSE needs to be installed to run AppImages. For some reason, some distributions don't have it installed by default. Information for installing FUSE on your distribution can be found here [AppImageKit's Wiki](https://github.com/AppImage/AppImageKit/wiki/FUSE)
 
-As for giving permisions, depending on your Linux distribution, double-clicking the executable should show a prompt asking if you want to execute the file. If this doesn't happen, you must `chmod` the `.sh`/`.AppImage` file. In your Linux distribution's terminal, use `chmod a+x P2MMLauncher.sh`/`chmod a+x p2mm-*-x86_64.AppImage` (`*` being the launcher version) to give yourself permission to execute the file. You should now be able to run the file.
+As for giving permissions, depending on your Linux distribution, double-clicking the executable should show a prompt asking if you want to execute the file. If this doesn't happen, you must `chmod` the `.sh`/`.AppImage` file. In your Linux distribution's terminal, use `chmod a+x P2MMLauncher.sh`/`chmod a+x p2mm-*-x86_64.AppImage` (`*` being the launcher version) to permit you to execute the file. You should now be able to run the file.
 
 <img src="Wiki-Images/FAQ/appimageexecuteprompt.png" alt="AppImage Execute Prompt" width="400"/>
 
-### **Q: Why are the ModFiles still downloading after awhile/failed to download?**
+### **Q: Why are the ModFiles still downloading after a while/failed to download?**
 
 A: The ModFiles are around 13 MB, so this shouldn't be too long of a download. The average internet connection should be able to download this, but there are cases for specific individuals where it is hard to download something of this size. If you are having trouble downloading the ModFiles, we've included a zipped-up version of the ModFiles on the latest [release](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) page. Hopefully, this works as a replacement for the launcher downloading the files for you. Once you've downloaded the zip, take the ModFiles folder and replace the one in your local p2mm folder, which is `C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0. Before copying over the newly downloaded ModFiles folder, close the launcher, and if there already are `ModFiles` and `.temp` folders, delete them both. You can start the launcher again after copying over the files.
 
 ### **Q: Why does it say the game path is invalid?**
 
-A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. There is currently a issue with Windows having Portal 2 installed onto another drive, please check out this [issue](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#portal-2-installed-on-a-different-drive-for-windows-systems) for more information. If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting or manually typing it.
+A: This usually occurs when it's the first time launching the launcher or if the Portal 2 directory has changed. The launcher should be able to retrieve the path for Portal 2 automatically. There is currently an issue with Windows having Portal 2 installed onto another drive. Please check out this [issue](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#portal-2-installed-on-a-different-drive-for-windows-systems) for more information. If not, go into the launcher's settings, go to `Launcher Config`, then `Portal 2 Path`. You can manually set Portal 2's game path by copying and pasting it into the input prompt or manually typing it.
 
 <img src="Wiki-Images/FAQ/fetchpathprompt.png" alt="Fetch Path Prompt" width="500"/>
 
@@ -69,9 +69,9 @@ A: This usually occurs when it's the first time launching the launcher or if the
 
 A: For clients to connect to the host, the host needs to open their router's port for this to work. You must give your clients your public IP with the server's port. We do not have an exact tutorial on how to do this since all routers have different processes for setting up port forwarding. A simple Google search of your router's model relating to port forwarding should help you with your answer.
 
-Hamachi, Radmin VPN, playit.gg, and ngrok are virtual networking tools we recommend that can help simplify this process if you do not know how, don't have the will, or are uncomfortable opening your router port for people to connect.
+Hamachi, Radmin VPN, and playit.gg are virtual networking tools we recommend that can help simplify this process if you do not know how, don't have the will, or are uncomfortable opening your router port for people to connect.
 
-The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
+The ports used by Portal 2 are `27015` and `27016`, the protocol that is utilized is UDP.
 
 ### **Q: I'm getting a partner disconnect message and a bunch of text on the top-left corner of my screen when I load into Portal 2!**
 
@@ -79,7 +79,7 @@ A: This means the launcher didn't load the mod onto Portal 2 correctly. Quit the
 
 ### **Q: Nobody can join. They keep getting the error "Connection to game server failed"!**
 
-A: This means you misconfigured the port forwarding, or something else is blocking the connection to your play session. Ensure the port is correctly set in the port forwarding settings of your router. If you are using Hamachi, Radmin VPN, playit.gg, ngrok, or anything else, ensure they are configured correctly. The ports used by Portal 2 are `27015` and `27016`, the protocol that should be used is UDP.
+A: This means you misconfigured the port forwarding, or something else is blocking the connection to your play session. Ensure the port is correctly set in the port forwarding settings of your router. If you use Hamachi, Radmin VPN, playit.gg, or anything else, ensure they are configured correctly. The ports used by Portal 2 are `27015` and `27016`. The protocol is UDP.
 
 ## **Interacting With P2:MM:**
 
@@ -89,7 +89,7 @@ A: As of version 2.1.0, support for [SAR](https://github.com/p2sr/SourceAutoReco
 
 ### **Q: One person joined, but everyone else times out or gets a server full error?**
 
-A: This can occur when you start a multiplayer session through the main menu buttons of Portal 2. Creating a play session this way locks the max player count back to the default two players. The launcher should automatically start you in the coop lobby. If you are in the menu already by some chance, you can properly start a session using the console using `map +mp_coop_lobby_3`. Doing it through the console will not re-lock the player count.
+A: This can occur when you start a multiplayer session through the main menu buttons of Portal 2. Creating a play session this way locks the max player count back to the default two players. The launcher should automatically start you in the coop lobby. If you are already in the menu, you can properly begin a session using the console using the command `map +mp_coop_lobby_3`. Doing it through the console will not re-lock the player count.
 
 ### **Q: Why can't I start the single-player campaign from the menu?**
 
@@ -103,7 +103,7 @@ A: Single-player maps can be started in two ways in the main coop lobby (`mp_coo
 
 ### **Q: How do I play workshop maps?**
 
-A: Before attempting to have people connect to you, make sure you and your clients have that workshop map subscribed and downloaded. They will be disconnected from the server if they do not have the map. For maps we have added support for, please check the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). These have been specifically made for the mod or have had special scripting created to work with the mod. Currently, the maps listed in #community-maps have been confirmed to work. Any other single-player or cooperative maps in the workshop may not work or break when played. Please let us know if you want to suggest a map to be added with custom support.
+A: Before attempting to have people connect to you, make sure you and your clients have that workshop map subscribed and downloaded. They will be disconnected from the server if they do not have the map. For maps we have added support for, please check the #community-maps channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). These have been specifically made for the mod or have had special scripting created to work with the mod. Currently, the maps listed in #community-maps have been confirmed to work. Any other single-player or cooperative maps in the workshop may not work or break when played. Please let us know if you want to suggest adding a map with custom support.
 
 <img src="Wiki-Images/FAQ/communitymapschannel.png" alt="Community Maps Channel" width="500"/>
 
@@ -119,11 +119,11 @@ If in the launcher, go to the launcher's settings, "Portal 2 Config", then "Cust
 
 <img src="Wiki-Images/FAQ/splitscreensetup.png" alt="Splitscreen Setup" width="500"/>
 
-If in the Portal 2 main menu, open the console, then type `ss_map mp_coop_lobby_3` and press enter. Start the mod, and you should be playing the mod in split-screen.
+If in the Portal 2 main menu, open the console, type `ss_map mp_coop_lobby_3` and press enter. Start the mod, and you should be playing the mod in split-screen.
 
 It is recommended to start in the main coop lobby (`mp_coop_lobby3`), but you can create a session on another map that begins with `mp_coop`. You can not start split-screen on single-player maps. You need to begin in the lobby and switch from there to use split-screen in a single-player map.
 
-Do note that not everything might work as intended. The split screen user's username that's playing as P-Body is named "split".
+Do note that not everything might work as intended. The split screen user's username playing as P-Body is named "split".
 
 <img src="Wiki-Images/FAQ/splitscreenloaded.png" alt="Splitscreen Loaded" width="500"/>
 
@@ -135,7 +135,7 @@ A: No, you can't get achievements in P2:MM due to how we perform specific action
 
 ### **Q: Why has some of my coop save progress reset or glitched out?**
 
-A: P2:MM can cause some weirdness with your cooperative saves. Since saves for coop are an internal system of Portal 2, we can't control how saving works. Because of how we use sv_cheats (as mentioned above) to perform specific actions, this also contributes to some save weirdness. It's also been determined in cases where the game fails to connect to Steam servers to check for coop save data and load it causing progress to start back at zero until the user reconnects. We will make future efforts to make save progress more stable and allow you to save progress.
+A: P2:MM can cause some weirdness with your cooperative saves. Because saves for coop are an internal system of Portal 2, we can't control how saving works. Because we use sv_cheats (as mentioned above) to perform specific actions, this also contributes to some save weirdness. It's also been determined that in cases where the game fails to connect to Steam servers to check for coop save data and load it, progress will start back at zero until the user reconnects to the Steam servers. We will make future efforts to make save progress more stable and allow you to preserve progress.
 
 ### **Q: I'm noticing player models sometimes T-Posing. What's that about?**
 
