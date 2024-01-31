@@ -16,19 +16,17 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 * **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 99% Complete (Useable just missing one image.)
 
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 90% Complete (Although mostly usable, Gaming Mode stuff has not been completed.)
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** WIP 90% Complete (Gaming Mode stuff has not been completed. Only useable though once `2.2.0` is released.)
 
 **Unofficially Supported System Installation Guides:**
 
-WIP
-
 These guides are for systems that aren't officially supported but are there if you want to try because somebody else managed to get it to work. We have not tested these systems out ourselves. We will not help you out if you want help with these unofficially supported systems.
 
-* **[MacOS Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/MacOS-Installation-Guide)** 0% Complete
+* **[MacOS Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/MacOS-Installation-Guide)** WIP 0% Complete
 
 **Other Resources:**
 
-* **[Contributions Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide)** 0% Completed
+* **[Contributions Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide)** WIP 50% Completed
 
 * **[P2:MM Discord Server](https://discord.com/invite/kW3nG6GKpF)**
 
