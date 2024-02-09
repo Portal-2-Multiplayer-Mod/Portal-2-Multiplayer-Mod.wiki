@@ -1,6 +1,6 @@
 # Steam Deck Installation Guide
 
-**Only the host must install the Portal 2: Multiplayer Mod. While Steam Deck/Steam OS 3.0 is based off of Arch Linux, and there is a Linux installation guide, please follow this guide though for the specific things in setting up P2:MM on Steam Deck. This guide only covers `2.2.0` because that is the only Steam Deck supported version**
+**Only the host must install the Portal 2: Multiplayer Mod. While Steam Deck/Steam OS 3.0 is based off of Arch Linux, and there is a Linux installation guide, please follow this guide though for the specific things in setting up P2:MM on Steam Deck.**
 
 <img src="Wiki-Images/Steam-Deck-Installation-Guide/p2mmsteamdeck.png" alt="P2:MM Steam Deck" width="600"/>
 
@@ -16,7 +16,7 @@ After Installation Information:
 * [What To Do Next](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#what-to-do-next)
 * [Need Help?/Other Information](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#need-helpother-information)
 
-This guide will break down each step into more detail for you to understand how to set up and use the mod. This guide differs from the Windows and Linux ones because it only goes over things in `2.2.0` because that's the only version which supports Steam Deck. The Portal 2: Multiplayer Mod will be referred also as P2:MM in this guide.
+This guide will break down each step into more detail for you to understand how to set up and use the mod. This guide differs from the Windows and Linux ones because it has parts specific toward Steam Deck. The Portal 2: Multiplayer Mod will be referred also as P2:MM in this guide.
 
 ## Download The Launcher Executable and xclip/wl-clipboard Through Pacman:
 
@@ -26,7 +26,7 @@ You will need to have `xclip` both `wl-clipboard` installed if you want to paste
 
 Open SteamOS's terminal Konsole and make sure you have a password set with `passwd`, set the password if necessary. Before you can install `xclip` and `wl-clipboard`, you need to disable SteamOS's read-only flag with `sudo steamos-readonly disable`, give the password you set with `passwd` when prompted. Install xclip and wl-clipboard using `sudo pacman -S xclip wl-clipboard`, say yes to installation when prompted.
 
-Now it's time to get the launcher, download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Steam Deck system. You need to get the `.AppImage` thats for `x86_64` because the Steam Deck is not an ARM Linux system. Only releases `2.2.0` and newer will support Steam Deck by using the `.AppImage`executable.
+Now it's time to get the launcher, download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Steam Deck system. You need to get the `.AppImage` thats for `x86_64`.
 
 If you want to compile or run directly from the source code instead, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
@@ -75,12 +75,12 @@ Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanat
 
 * Start Game: This button starts up P2:MM; it proceeds to mount the mod onto your Portal 2 installation and then automatically launches Portal 2. We recommend checking out the other options before starting the mod, though.
 
-* Settings: Where the settings for both the launcher and the mod itself are. These aren’t all the settings you can customize though. More on that in [Deeper Configuration of Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide/#deeper-configuration-of-portal-2-multiplayer-mod).
-  * Portal 2 Path: Where your path to Portal 2 is defined for the launcher to use. The launcher should be able to automatically grab the path of your Portal 2 installation (check this [info](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-does-it-say-the-game-path-is-invalid) if not). You can alter this if needed, but if it fails to find your manually set path, it will automatically try to find the right path again.
+* Settings: Where the settings for both the launcher and the mod itself are. Here are some of the settings in more detail. These aren’t all the settings you can customize. More on that in [Deeper Configuration of Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#deeper-configuration-of-portal-2-multiplayer-mod).
+  * Portal 2 Path: Where your path to Portal 2 is defined for the launcher to use. The launcher should be able to automatically grab the path of your Portal 2 installation (check this [info](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-does-it-say-the-game-path-is-invalid) if not). You can alter this if needed, but if it fails to find your manually set path, it will automatically try to locate the right path again.
   * Custom Launch Options: Used to customize the launch options ran with Portal 2. This option can change the initial starting map and add other launch options. Currently, the Source launch options programmed to run with Portal 2 are `-novid -allowspectators -nosixense +developer 918612 +clear -conclearlog -usercon (Custom-Launch-Options)`. Not all Source launch options work for Portal 2, so use the VDC’s "[Command line options](https://developer.valvesoftware.com/wiki/Command_line_options)" page for reference.
   * The Admins Menu: This menu allows you to add yourself and other players as admins in your P2:MM play session. As the host, you will be given the highest permission level by default, but a prompt saying this will occur on every map load. You can add yourself if you want to turn off that message. You must input your username and Steam account Steam3 ID, only the last number part. You can get your ID using [SteamDB’s Account Calculator](https://steamdb.info/calculator).
 
-* Update: Use this to check for any ModFiles or launcher client updates. This button will also work to update from the 2.0 series to the 3.0 series whenever it is released.
+* Update: Use this to check for any ModFiles or launcher client updates.
 
 * Manual Mounting: This is your go-to if you need to test mounting the mod but not running it.
 
@@ -160,7 +160,7 @@ You can view all our artwork assets in our [P2:MM Art repository](https://github
 
 Please go check out the [FAQ](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)) if you are having trouble before heading over to the #mod-help forum channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF). You can also hang out to talk and see what other stuff we have cooking up. If you find any bugs or issues with the mod, please post an issue post in this GitHub Repository’s [Issue](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/issues) section.
 
-We also plan to have a new instructional setup video for the Portal 2: Multiplayer mod, which will primarily focus on only the latest version of P2:MM, `2.2.0`, and also goes over the specific Steam Deck setup steps.
+We also plan to have a new instructional setup video for the Portal 2: Multiplayer mod, which will primarily focus on only the latest version of P2:MM and also go over the specific Steam Deck setup steps.
 
 Wish to contribute to the Portal 2: Multiplayer Mod? Please go check out our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki page!
 

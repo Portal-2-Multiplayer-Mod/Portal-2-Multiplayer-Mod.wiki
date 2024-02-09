@@ -13,13 +13,13 @@
 
 ## Current Issues With P2:MM:
 
+### Portal 2: Multiplayer Mod Versions `2.1.0` And Older No Longer Work Properly:
+
+Not to long ago (as of writing 02/09/24), Valve has made updates to Portal 2 patching exploits and other bugs. Unfortunately, the update done on 02/05/24 has thrown off the launchers patching for `2.1.0` and older causing them to no longer work crashing the game immediately as it starts.. This hasn't been the case for the newest `2.2.0` release as we used a different patching method that does it with a Source engine plugin at runtime rather than what the launcher does. If you happen to be using version `2.1.0` or older and see a error prompt saying that Portal 2 encountered an Runtime Error, don't close this error prompt. Portal 2 will continue running but if you close the prompt it will close the game. This hasn't happened for everyone though so its best to just get the newest release instead.
+
 ### Steam No Login:
 
-For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and we think Valve has done something that's screwing with all multiplayer sessions with Portal 2. It could be something with P2:MM, so we'll continue to investigate it as we approach the `2.2.0` release of P2:MM.
-
-### Certain Linux Distributions Won't Run:
-
-Certain Linux distributions have had issues with running the launcher. These issues have been with the `.sh` launcher, not the `.AppImage`, due to how the compiled `.sh` fails to access specific system library files, among other issues. Ubuntu has been one of these distributions that is causing the most problems. Our solution has been to use AppImages instead of the `.sh` files that `pyinstaller` produces. The only flaw is that we need two separate AppImages for ARM and non-ARM systems. AppImages will only be for releases `2.2.0` and newer.
+For those who are having problems with a No Steam Logon error, this is something that has recently occurred, and Valve has made updates to Portal 2 that have caused these disconnect messages to appear for all multiplayer sessions (cooperative initiative) and not just P2:MM. Hopefully Valve fixes this issue, which we pretty sure they did with the same update they made which broken versions `2.1.0` and older. See above issue.
 
 ### Portal 2 Installed On A Different Drive For Windows Systems:
 
