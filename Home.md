@@ -16,7 +16,7 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 * **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 99% Complete (Useable just missing one image.)
 
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** WIP 90% Complete (Gaming Mode stuff has not been completed. Only useable though once `2.2.0` is released.)
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** WIP 90% Complete (Gaming Mode stuff has not been completed. Desktop mode useable, please wait for control config guide to be finished)
 
 **Unofficially Supported System Installation Guides:**
 
