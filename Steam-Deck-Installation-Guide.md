@@ -1,6 +1,6 @@
 # Steam Deck Installation Guide
 
-**Only the host must install the Portal 2: Multiplayer Mod. While Steam Deck/Steam OS 3.0 is based off of Arch Linux, and there is a Linux installation guide, please follow this guide though for the specific things in setting up P2:MM on Steam Deck.**
+**Only the host must install the Portal 2: Multiplayer Mod! While Steam Deck/Steam OS 3.0 is based off of Arch Linux, and there is a Linux installation guide, please follow this guide though for the specific things in setting up P2:MM on Steam Deck.**
 
 <img src="Wiki-Images/Steam-Deck-Installation-Guide/p2mmsteamdeck.png" alt="P2:MM Steam Deck" width="600"/>
 
@@ -18,7 +18,7 @@ After Installation Information:
 
 This guide will break down each step into more detail for you to understand how to set up and use the mod. This guide differs from the Windows and Linux ones because it has parts specific toward Steam Deck. The Portal 2: Multiplayer Mod will be referred also as P2:MM in this guide.
 
-## Download The Launcher Executable and xclip/wl-clipboard Through Pacman:
+## Download The Launcher Executable and xclip/wl-clipboard Through Pacman
 
 First things first, you need to go into Desktop Mode on your Steam Deck. Open up the Steam menu by pressing the Steam button on your Steam Deck, select "Power", then select "Switch to Desktop". You will now be transported to the KDE X11 desktop environment.
 
@@ -32,11 +32,11 @@ If you want to compile or run directly from the source code instead, please foll
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/latestdownloadpage.png" alt="Latest Download Page" width="600"/>
 
-## Setup Network Or Software to Allow Clients To Connect:
+## Setup Network Or Software to Allow Clients To Connect
 
 Before starting the launcher, you should set up your network to allow clients to access your P2:MM play session. Setting up your network can be done in two ways: port forwarding through your router’s configuration interface or using a networking tool like Hamachi or something similar. You do not need to do both.
 
-### Port Forwarding:
+### Port Forwarding
 
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router’s model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router’s configuration menu.
 
@@ -48,7 +48,7 @@ Take your local IP address and stick it in where you give your local IP address 
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/portforwardconfig.png" alt="Port Forwarding Config" width="500"/>
 
-### Networking Tool:
+### Networking Tool
 
 playit.gg and Hamachi are some networking tools for Steam Deck we recommend that can help simplify this process if you do not know how, don’t have the will, or are uncomfortable opening your router port for people to connect. We won’t involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
 
@@ -61,7 +61,7 @@ playit.gg and Hamachi are some networking tools for Steam Deck we recommend that
   * Pros: Been around for a while, well known, and works when set up correctly.
   * Cons: Not updated too often, can be complicated to set up if you're not too experienced with setting these things up.
 
-## Running the Launcher and Configuring The Portal 2: Multiplayer Mod:
+## Running the Launcher and Configuring The Portal 2: Multiplayer Mod
 
 Once you’ve set up your networking, you will need to add the P2:MM AppImage to Steam, that way you can play the mod in Gaming Mode. Simply open up Steam and add the executable as a Non-Steam Game. Once that's done you should double click the `.AppImage` to start up the launcher, it will ask to give permissions to execute. If double clicking doesn't work you need to `chmod` the launcher executable with `chmod a+x` in Konsole. You might have to also execute the launcher using Konsole using  `./p2mm-#-x86_64.AppImage` (# being the version number). So why not execute it through Steam if you've just added it there? [Here's the answer to that in the FAQ.](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#220-and-newer-only-starting-appimage-first-time-using-steam)
 
@@ -69,7 +69,7 @@ If the executable runs, you will be presented with an update dialogue if you’v
 
 <img src="Wiki-Images/Steam-Deck-Installation-Guide/p2mmmainmenusteamdeck.png" alt="P2:MM Main Menu Steam Deck" width="500"/>
 
-### **P2:MM Menu Breakdown:**
+### P2:MM Menu Breakdown
 
 Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanation of some settings.
 
@@ -90,7 +90,7 @@ Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanat
 
 * Exit: No clue what this button does. Why don’t you try it out? :)
 
-### **Deeper Configuration of Portal 2: Multiplayer Mod**
+### Deeper Configuration of Portal 2: Multiplayer Mod
 
 As the Settings menu breakdown mentions, those aren’t the only options you can customize. There are two additional files in the ModFiles directory, which are located in `~/home/deck/Documents/p2mm`. This assumes you said "Yes" to the update prompt when starting the launcher. If not, press the "Update" main menu button to download the ModFiles.
 
@@ -102,13 +102,13 @@ The first one contains many options that allow you to turn many mod features on 
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="700"/>
 
-## Starting The Portal 2: Multiplayer Mod and Inviting Players:
+## Starting The Portal 2: Multiplayer Mod and Inviting Players
 
 Congrats if you made it this far! Nex you need to decide whether you are going to play the mod in Gaming Mode or Desktop Mode. Both unfortunately don't work equally due to how Valve setup the Steam Decks control scheme for Desktop Mode. Using a keyboard and mouse in Desktop Mode works, but the Steam Decks buttons won't work properly for input prompts and sometimes basic menu navigation. In Gaming Mode, we have made specific GUI and setup controls to be accommodated if using the Steam Deck as a handheld instead of using keyboard and mouse, although you still can use a keyboard and mouse in Gaming Mode.
 
-If you plan to use P2:MM in just Desktop Mode or Gaming Mode with keyboard and mouse, then you are free to skip this. But if you also want to use it in Gaming Mode, you will need to use our controller config for
+If you plan to use P2:MM in just Desktop Mode or Gaming Mode with keyboard and mouse, then you are free to skip this. But if you also want to use it in Gaming Mode, you will need to use our controller config for the launcher.
 
->Get steam deck config done
+>Steam Deck Control Scheme Not Done Yet :(
 
 <img src="Wiki-Images/Steam-Deck-Installation-Guide/sdcontrolsetup.png" alt="Steam Deck Control Setup" width="700"/>
 
@@ -118,7 +118,7 @@ Once you’re in the hub, you can now invite your clients. If you followed the [
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/playersjoinnedin.png" alt="Players Joined In" width="600"/>
 
-## What To Do Next:
+## What To Do Next
 
 Now that you’re in with your clients, what’s there to do in the Portal 2: Multiplayer Mod?
 
@@ -134,9 +134,9 @@ Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regul
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/workshopmapitmvcoop.png" alt="Workshop Map ITMVCoop" width="600"/>
 
-## Optional Steam Art:
+## Optional Steam Art
 
-If you ever decide to add the launcher as a Non-Steam game on Steam in order to execute it from there, you'll most likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork, there are six backgrounds but only one is shown.
+If you ever decide to add the launcher as a Non-Steam game on Steam in order to execute it from there, you'll most likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork, there are six backgrounds but only one is shown. You can view all our artwork assets in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART) on GitHub.
 
 [Grid Vertical](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png) Thank you Simmyono on Discord for this!
 
@@ -146,15 +146,13 @@ If you ever decide to add the launcher as a Non-Steam game on Steam in order to 
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png?raw=true" alt="Grid Horizontal" width="400"/>
 
-[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png)
+[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png) More backgrounds in the [P2:MM art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART).
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png?raw=true" alt="Background 1" width="600"/>
 
-[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png) Logo Located At Bottom Left Of The Background And Icon Shown In Game List, Changing The Icon In Steam Doesn't Effect The Icon Of The Launcher
+[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png) Logo located at bottom left of the background and icon shown in game list. Changing the icon in Steam doesn't effect the icon of the launcher.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png?raw=true" alt="Logo/Icon" width="200"/>
-
-You can view all our artwork assets in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART) on GitHub.
 
 ## Need Help?/Other Information
 

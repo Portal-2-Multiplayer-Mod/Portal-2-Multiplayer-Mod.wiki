@@ -1,6 +1,6 @@
 # Linux Installation Guide
 
-**Only the host must install the Portal 2: Multiplayer Mod.**
+**Only the host must install the Portal 2: Multiplayer Mod!**
 
 <img src="Wiki-Images/Linux-Installation-Guide/p2mmlinux.png" alt="P2:MM Linux" width="600"/>
 
@@ -18,7 +18,7 @@ After Installation Information:
 
 This guide will break down each step into more detail for you to understand how to set up and use the mod. You need to get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version, and currently the only one thats working. The Portal 2: Multiplayer Mod will be referred to as P2:MM in this guide.
 
-## Download The Launcher Executable and xclip/wl-clipboard Through Pacman:
+## Download The Launcher Executable and xclip/wl-clipboard Through Pacman
 
 It is recommended to have installed `xclip` if you're using X11 or `wl-clipboard` if you're using Wayland if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Open your distribution terminal and install `xclip` if X11 or `wl-clipboard` if Wayland, using your systems package manager. The copy-paste system we used before was with `pyperclip`, but this wasn't fully compatible with some distributions. It turns out that all `pyperclip` does for Linux systems is try running the copy-paste operations with `xclip/wl-clipboard` using OS command calls. It looks for other Linux or Python packages to handle the copy-paste operations if `xclip/wl-clipboard` isn't installed. Because of the mixed compatibility and how we didn't want to import/pack a Python module we wouldn't use directly, we decided it was best to have the user install `xclip/wl-clipboard` and the launcher would make the appropriate OS command calls.
 
@@ -28,11 +28,11 @@ If you want to compile or run directly from the source code instead, please foll
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/latestdownloadpage.png" alt="Latest Download Page" width="600"/>
 
-## Setup Network Or Software to Allow Clients To Connect:
+## Setup Network Or Software to Allow Clients To Connect
 
 Before starting the launcher, you should set up your network to allow clients to access your P2:MM play session. Setting up your network can be done in two ways: port forwarding through your router's configuration interface or using a networking tool like Hamachi or something similar. You do not need to do both.
 
-### Port Forwarding:
+### Port Forwarding
 
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router's model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router's configuration menu.
 
@@ -44,7 +44,7 @@ Take your local IP address and stick it in where you give your local IP address 
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/portforwardconfig.png" alt="Port Forwarding Config" width="500"/>
 
-### Networking Tool:
+### Networking Tool
 
 playit.gg and Hamachi are some networking tools for Linux we recommend that can help simplify this process if you do not know how, don't have the will, or are uncomfortable opening your router port for people to connect. We won't involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
 
@@ -57,7 +57,7 @@ playit.gg and Hamachi are some networking tools for Linux we recommend that can 
   * Pros: Been around for a while, well known, and works when set up correctly.
   * Cons: Not updated too often, can be complicated to set up if you're not too experienced with setting these things up.
 
-## Running the Launcher and Configuring The Portal 2: Multiplayer Mod:
+## Running the Launcher and Configuring The Portal 2: Multiplayer Mod
 
 Once you've set up your networking, it's finally time to start the P2:MM launcher. Double-click the `.sh` or `.AppImage` to initiate the launcher. It may ask to give permission to execute. If double-clicking doesn't work, you must `chmod` the launcher executable with `chmod a+x` in your distribution's terminal. You might also have to execute the launcher using your distribution's terminal using `./P2MMLauncher.sh` or `./p2mm-#-*.AppImage` (# being the version number and * being the system architecture).
 
@@ -65,7 +65,7 @@ If the executable runs, you will be presented with an update dialogue if you've 
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/p2mmmainmenu.png" alt="P2:MM Main Menu" width="500"/>
 
-### **P2:MM Menu Breakdown:**
+### P2:MM Menu Breakdown
 
 Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanation of some settings.
 
@@ -86,7 +86,7 @@ Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanat
 
 * Exit: No clue what this button does. Why don't you try it out? :)
 
-### **Deeper Configuration of Portal 2: Multiplayer Mod**
+### Deeper Configuration of Portal 2: Multiplayer Mod
 
 As the Settings menu breakdown mentions, those aren't the only options you can customize. Two additional files are in the ModFiles directory, located in `~/.config/p2mm`. Their location assumes you said "Yes" to the update prompt when starting the launcher. If not, press the "Update" main menu button to download the ModFiles.
 
@@ -98,7 +98,7 @@ The first one contains many options that allow you to turn many mod features on 
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="700"/>
 
-## Starting The Portal 2: Multiplayer Mod and Inviting Players:
+## Starting The Portal 2: Multiplayer Mod and Inviting Players
 
 Congrats if you made it this far! Now it's time for the moment you've been waiting for! It's time to start the Portal 2: Multiplayer Mod! Go ahead and click the "Start Game" button on the main menu, and the mod will automatically mount its files onto Portal 2 and start up the game. You should soon see our custom loading screen as you load into the main coop lobby unless you have changed which map it starts on in the "Custom Launch Options" setting.
 
@@ -106,7 +106,7 @@ Once you're in the hub, you can now invite your clients. If you followed the [Po
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/playersjoinnedin.png" alt="Players Joined In" width="600"/>
 
-## What To Do Next:
+## What To Do Next
 
 Now that you're in with your clients, what's there to do in the Portal 2: Multiplayer Mod?
 
@@ -122,9 +122,9 @@ Assuming you started in the main lobby (`mp_coop_lobby_3`), you can do the regul
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/workshopmapitmvcoop.png" alt="Workshop Map ITMVCoop" width="600"/>
 
-## Optional Steam Art:
+## Optional Steam Art
 
-If you ever decide to add the launcher as a Non-Steam game on Steam to execute it from there, you'll likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork. There are six backgrounds, but only one is shown.
+If you ever decide to add the launcher as a Non-Steam game on Steam in order to execute it from there, you'll most likely notice the blandness of it without any Steam art. Don't worry though we got you covered with our own Steam artwork which you can download and set in Steam. Below are links and previews of each piece of Steam artwork, there are six backgrounds but only one is shown. You can view all our artwork assets in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART) on GitHub.
 
 [Grid Vertical](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_grid_vertical.png) Thank you Simmyono on Discord for this!
 
@@ -134,15 +134,13 @@ If you ever decide to add the launcher as a Non-Steam game on Steam to execute i
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_grid_horizontal.png?raw=true" alt="Grid Horizontal" width="400"/>
 
-[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png)
+[Background 1](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png) More backgrounds in the [P2:MM art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART).
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_background_1.png?raw=true" alt="Background 1" width="600"/>
 
-[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png) Logo Located At Bottom Left Of The Background And Icon Shown In Game List, Changing The Icon In Steam Doesn't Effect The Icon Of The Launcher
+[Logo/Icon](https://raw.githubusercontent.com/Portal-2-Multiplayer-Mod/P2MM-ART/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png) Logo located at bottom left of the background and icon shown in game list. Changing the icon in Steam doesn't effect the icon of the launcher.
 
 <img src="https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART/blob/main/Steam%20Artwork%20Assets/steam_P2MM_logo_icon.png?raw=true" alt="Logo/Icon" width="200"/>
-
-You can view all our artwork assets on GitHub in our [P2:MM Art repository](https://github.com/Portal-2-Multiplayer-Mod/P2MM-ART).
 
 ## Need Help?/Other Information
 
