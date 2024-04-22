@@ -73,8 +73,8 @@ Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanat
 * Start Game: This button starts up P2:MM; it proceeds to mount the mod onto your Portal 2 installation and then automatically launches Portal 2. We recommend checking out the other options before starting the mod, though.
 
 * Settings: Where the settings for both the launcher and the mod itself are. Here are some of the settings in more detail. These aren’t all the settings you can customize. More on that in [Deeper Configuration of Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide/_edit#deeper-configuration-of-portal-2-multiplayer-mod).
+  * Custom Launch Options: Used to customize the launch options ran with Portal 2. This option can change the initial starting map and add other launch options. Currently, the Source launch options programmed to run with Portal 2 are `-novid -allowspectators -nosixense +clear -conclearlog -usercon (Custom-Launch-Options)`. Not all Source launch options work for Portal 2, so use the VDC’s [Command line options](https://developer.valvesoftware.com/wiki/Command_line_options) page for reference.
   * Portal 2 Path: Where your path to Portal 2 is defined for the launcher to use. The launcher should be able to automatically grab the path of your Portal 2 installation (check this [info](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#q-why-does-it-say-the-game-path-is-invalid) if not). You can alter this if needed, but if it fails to find your manually set path, it will automatically try to locate the right path again.
-  * Custom Launch Options: Used to customize the launch options ran with Portal 2. This option can change the initial starting map and add other launch options. Currently, the Source launch options programmed to run with Portal 2 are `-novid -allowspectators -nosixense +developer 918612 +clear -conclearlog -usercon (Custom-Launch-Options)`. Not all Source launch options work for Portal 2, so use the VDC’s "[Command line options](https://developer.valvesoftware.com/wiki/Command_line_options)" page for reference.
   * The Admins Menu: This menu allows you to add yourself and other players as admins in your P2:MM play session. As the host, you will be given the highest permission level by default, but a prompt saying this will occur on every map load. You can add yourself if you want to turn off that message. You must input your username and Steam account Steam3 ID, only the last number part. You can get your ID using [SteamDB’s Account Calculator](https://steamdb.info/calculator).
 
 * Update: Use this to check for any ModFiles or launcher client updates.
@@ -89,15 +89,13 @@ Here is a breakdown of the P2:MM launcher main menu and a more in-depth explanat
 
 ### Deeper Configuration of Portal 2: Multiplayer Mod
 
-As the Settings menu breakdown mentions, those aren’t the only options you can customize. Two additional files are in the ModFiles directory, located in `C:\Users\(current user)\Documents\p2mm`. Their location assumes you said "Yes" to the update prompt when starting the launcher. If not, press the "Update" main menu button to download the ModFiles.
+As the Settings menu breakdown mentions, those aren’t the only options you can customize. One additional file in the ModFiles directory, located in `C:\Users\(current user)\Documents\p2mm`. The ModFiles folder will only be there if you said "Yes" to the update prompt when starting the launcher to download the ModFiles. If not, press the "Update" main menu button to download the ModFiles.
 
-If you go deeper into the ModFiles directory, you can find all the files used by Portal 2, which the launcher mounts onto Portal 2. These files are mounted like a `portal2_dlc` folder, which Valve has hardcoded to overwrite any files in a numbered DLC folder below it and the `portal2` folder. The two additional files you can customize are `ModFiles\Portal 2\install_dlc\scripts\vscripts\multiplayermod\config.nut` and `ModFiles\Portal 2\install_dlc\cfg\listenserver.cfg`.
-
-<img src="Wiki-Images/General-Installation-Guide-Photos/listenservercfgpreview.png" alt="listenserver.cfg Preview" width="700"/>
-
-The first one contains many options that allow you to turn many mod features on or off, enable debugging options, and customize the music that plays in the coop lobby (`mp_coop_lobby_3`). You can also manually set the Admins if you don’t do it in the launcher. Each config option has comments that go into detail about what it does. The second file is a file that is run every map change and map load. Here, you can type in console commands that you want to run every map change.
+If you go deeper into the ModFiles directory, you can find all the files which the launcher mounts onto Portal 2. The additional file you can customize is `ModFiles\Portal 2\install_dlc\scripts\vscripts\multiplayermod\config.nut`.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/confignutpreview.png" alt="config.nut Preview" width="700"/>
+
+The config file contains many options that allow you to turn many mod features on or off, enable debugging options, and customize the music that plays in the cooperative lobby (`mp_coop_lobby_3` only). You can also manually set the Admins if you don’t do it in the launcher. Each config option has comments that go into detail about what it does.
 
 ## Starting The Portal 2: Multiplayer Mod and Inviting Players
 
@@ -113,7 +111,7 @@ Now that you’re in with your clients, what’s there to do in the Portal 2: Mu
 
 **Chat Commands:**
 
-P2:MM gives the host and clients access to a range of chat commands that can be executed by typing into chat starting with `!`. To see what commands you can access, type `!help` into the chat (press "T" to access it) and press enter. There will be a list of commands as well as what they do. Type `!help (command name)` if you want info on a specific command. These commands give you control over certain things, from changing your player model color to slapping players across the map to kicking any pesky players giving you trouble. Some of these commands also use targeting parameters, just like Minecraft. "@b" targets all Atlas/Blue team players, "@o" targets all P-Body/Orange/Red team players, and "@s" targets all single-player team players.
+P2:MM gives the host and clients access to a range of chat commands that can be executed by typing into chat starting with `!`. To see what commands you can access, type `!help` into the chat (press "T" to access it) and press enter. There will be a list of commands as well as what they do. Type `!help (command name)` if you want info on a specific command. These commands give you control over certain things, from changing your player model color to slapping players across the map to kicking any pesky players giving you trouble. Some of these commands also use targeting parameters, just like Minecraft. "@a" targets all players, "@b" targets all Atlas/Blue team players, "@o" targets all P-Body/Orange/Red team players, and "@s" targets all single-player team players.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/chatcommands!help.png" alt="Chat Commands !help" width="500"/>
 
@@ -151,4 +149,4 @@ We also plan to have a new instructional setup video for the Portal 2: Multiplay
 
 Wish to contribute to the Portal 2: Multiplayer Mod? Please go check out our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki page!
 
-# I hope you enjoy playing The Portal 2: Multiplayer Mod! :D
+# We Hope You Enjoy Playing The Portal 2: Multiplayer Mod! :D
