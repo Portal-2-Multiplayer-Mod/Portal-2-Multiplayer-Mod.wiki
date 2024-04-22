@@ -41,7 +41,7 @@ In older versions of the launcher for Windows systems, checks for Portal 2 insta
 
 The simplest solution for Windows would be to specify the path manually. The launcher will then be able to find your Portal 2 installation. If that doesn't work, moving your Portal 2 installation to your central `C:` drive is simple.
 
-A tacky solution if you don't want to transfer your installation or can't due to lack of disk space is to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`p2mm\ModFiles\Portal 2\install_dlc\(these files)`) from the local p2mm directory (`C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0) into the `portal2_dlc` folder. From there, you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +developer 918612 +clear +map mp_coop_lobby_3` (see image below), then manually start the game through Steam. This manual setup should work.
+A tacky solution if you don't want to transfer your installation or can't due to lack of disk space is to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`p2mm\ModFiles\Portal 2\install_dlc\(these files)`) from the local p2mm directory (`C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0) into the `portal2_dlc` folder. From there, you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +clear +map mp_coop_lobby_3` (see image below), then manually start the game through Steam. This manual setup should work.
 
 <img src="Wiki-Images/FAQ/steamlaunchoptions.png" alt="Steam Launch Options" width="600"/>
 
@@ -105,6 +105,10 @@ A: This means you misconfigured the port forwarding, or something else is blocki
 
 Portal 2 uses ports `27015` and `27016`, and the protocol is UDP.
 
+### **Q: How do I set a password on my play session?**
+
+A: A password can be set once the game has loaded. All you have to do is open the developer console and type in `sv_password (your password)`. Your clients will then have to input the developer console command `password (your play session's password)` before using the `connect` command.
+
 ## **Interacting With P2:MM**
 
 ### **Q: Does SAR (Source Auto Record) work?**
@@ -117,11 +121,11 @@ A: This can occur when you start a multiplayer session through the main menu but
 
 ### **Q: Why can't I start the single-player campaign from the menu?**
 
-A: This is intentional. For the mod to patch into the single-player maps to allow other players to join, you must start in the cooperative lobby and change maps to the single-player campaign. **See the questions below if you want to play single-player or workshop maps.**
+A: This is intentional. The mod needs to start with a multiplayer map for it to setup and patch correctly. **See the questions below if you want to play single-player or workshop maps.**
 
 ### **Q: How do I play single-player maps?**
 
-A: Single-player maps can be started in two ways in the main cooperative lobby (`mp_coop_lobby_3`). You can use the chat command `!spchapter (chapter number here)` or the Portal 2 console command `changelevel`. For `changelevel`, you need to know the exact name of the map file. Using `maps *` in the console will display a complete list of available maps in the base map directory in all game folders (`portal2`, `portal2_dlc1`, `portal2_dlc2`, etc). Those with `sp_a` are the official Portal 2 campaign maps. Here is a [link](https://wiki.portal2.sr/List_of_Singleplayer_maps) to the Portal 2 Speed Running Wiki showing which 62 single-player maps are associated with their map file name. We currently only support those single-player maps. Any supported workshop single-player maps will be in the #community-maps channel on our [Discord server](https://discord.com/invite/kW3nG6GKpF). Any other from mods, the workshop, or other sources will either not work or be broken.
+A: Single-player maps can be started in three ways. The first way is to use the launcher's `Custom-Launch-Options` setting. Simply put in `+map (single-player map here)`. You can also instead use `+ss_map` instead of `+map` for splitscreen. The next two are involved in game. You can use the chat command `!spchapter (chapter number here)` if already in-game. If you are on the menu of Portal 2, you can use the console command `map (single-player map here)`, if you are in-game already, `changelevel (map name here)`. We currently only support he official 62 single-player campaign maps. Any supported workshop single-player maps will be in the #community-maps channel on our [Discord server](https://discord.com/invite/kW3nG6GKpF). Any other from mods, the workshop, or other sources will either not work or be broken.
 
 <img src="Wiki-Images/FAQ/singleplayermapbutp2mm.png" alt="Single-player Map But P2:MM" width="500"/>
 
