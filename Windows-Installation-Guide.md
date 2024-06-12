@@ -20,7 +20,7 @@ This guide will break down each step into more detail for you to understand how 
 
 ## Download The Launcher Executable
 
-Download the launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2:MM for Windows works only on 64-bit versions of Windows 10 and 11.
+Download the `.exe` launcher [here](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/releases/latest) for your Windows system. P2:MM for Windows works only on 64-bit versions of Windows 10 and 11.
 
 If you want to compile or run directly from the source code instead, please follow the start of our [Contributions](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Contribution-Guide) wiki guide.
 
