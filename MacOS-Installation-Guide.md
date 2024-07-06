@@ -1,3 +1,5 @@
-WIP
+# NOTE: MACOS IS NOT OFFICIALLY SUPPORTED, IF YOU HAVE PROBLEMS, WE WILL NOT HELP YOU WITH ANY MACOS PROBLEMS!
 
-NOTE: NOT OFFICIALLY SUPPORTED!
+**Somehow someone got it to work on MacOS. However, with Apple killing 32-bit support for applications, of which Portal 2 is one, and other finicky gimmicks and other stupidity with MacOS, it's not easy. We never programmed the launcher or the mod for Portal 2 itself with MacOS in mind. If you get it to work, good on you, but we won't be able to give you any active support if your issue involves MacOS causing those issues specifically.**
+
+***If you really want to try it out on MacOS, see [this Discord message](https://discord.com/channels/839651379034193920/839651381383397378/1158805474108506203) of someone who managed to pull it off in our [Discord server](https://discord.com/invite/kW3nG6GKpF).***
