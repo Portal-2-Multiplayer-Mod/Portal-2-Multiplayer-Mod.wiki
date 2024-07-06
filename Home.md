@@ -20,9 +20,9 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 **Unofficially Supported System Installation Guides:**
 
-These guides are for systems that aren't officially supported but are there if you want to try because somebody else managed to get it to work. We have not tested these systems out ourselves. We will not help you out if you want help with these unofficially supported systems.
+These guides are for systems that aren't officially supported, but they are there if you want to try them because somebody else managed to get them to work. We have not tested these systems ourselves. We will not help you out if you want help with these unofficially supported systems. If you have a problem that doesn't directly involve the unsupported system, then that's fine, but if your issue is caused specifically by the unsupported system, then we can't help.
 
-* **[MacOS Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/MacOS-Installation-Guide)** WIP 0% Complete
+* **[MacOS Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/MacOS-Installation-Guide)**
 
 **Other Resources:**
 
