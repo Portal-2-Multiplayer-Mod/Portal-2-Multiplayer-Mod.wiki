@@ -1,6 +1,6 @@
 # Welcome to the Portal 2: Multiplayer Mod 2.0 Series Wiki
 
-**WARNING: THIS STUFF IS STILL WIP! NOT EVERYTHING IS READY OR WRITTEN OUT YET!**
+**WARNING: THESE GUIDES ARE STILL WIP!**
 
 Here, you can find the installation guides, contribution guide, and FAQ for the Portal 2: Multiplayer Mod.
 
