@@ -45,12 +45,6 @@ A tacky solution if you don't want to transfer your installation or can't due to
 
 <img src="Wiki-Images/FAQ/steamlaunchoptions.png" alt="Steam Launch Options" width="600"/>
 
-### (`2.2.0` AND NEWER ONLY) Starting AppImage First Time Using Steam
-
-A minor issue can occur if you're setting up the AppImage version of the launcher to run it in Steam by adding it as a Non-Steam game, but it's also your first time launching it. For some reason, running through Steam blocks the launcher's ability to detect the system's language automatically. This bug doesn't break or crash the launcher as it is programmed to default to English if it can't get the system's locale or an unsupported one is detected. Our launcher has been translated to support Español, Français, Polski, Português (Brasil), 简体中文 (Simplified Chinese), and 繁體中文 (Traditional Chinese). Any other will default to English.
-
-There is a solution, but it's only applicable if you still need to start the launcher for the first time. Just launch it via the executable and not through Steam. However, if you have already launched it via Steam, you must change the language in the settings.
-
 ## Setting Up P2:MM
 
 ### **Q: Does everyone need the mod installed?**
