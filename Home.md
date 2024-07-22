@@ -14,9 +14,9 @@ Here, you can find the installation guides, contribution guide, and FAQ for the 
 
 * **[Windows Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide)**
 
-* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)** 99% Complete (Useable just missing one image.)
+* **[Linux Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Linux-Installation-Guide)**
 
-* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)** 90% Complete (Desktop Mode is useable. Control configuration for SD has not been created yet so Gaming Mode is currently keyboard and mouse only.)
+* **[Steam Deck Installation Guide](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide)**
 
 **Unofficially Supported System Installation Guides:**
 
