@@ -9,7 +9,7 @@ Installing for Steam Deck is as follows:
 1. [Download The Launcher Executable and xclip/wl-clipboard Through Pacman](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#download-the-launcher-executable)
 2. [Setup Network Or Software to Allow Clients To Connect](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#setup-network-or-software-to-allow-clients-to-connect)
 3. [Running the Launcher and Configuring The Portal 2: Multiplayer Mod](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#running-the-launcher-and-configuring-the-portal-2-multiplayer-mod)
-4. [Setting Up Controls, Starting The Portal 2: Multiplayer Mod, and Inviting Players](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#starting-the-portal-2-multiplayer-mod-and-inviting-players)
+4. [Setting Up Controls, Starting The Portal 2: Multiplayer Mod, and Inviting Players](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Steam-Deck-Installation-Guide#setting-up-controls-starting-the-portal-2-multiplayer-mod-and-inviting-players)
 
 After Installation Information:
 
