@@ -30,6 +30,22 @@ If you want to compile or run directly from the source code instead, please foll
 
 Before starting the launcher, you should set up your network to allow clients to access your P2:MM play session. Setting up your network can be done in two ways: port forwarding through your router’s configuration interface or using a networking tool like Hamachi or something similar. You do not need to do both.
 
+### Networking Tool
+
+playit.gg, Radmin VPN, and Hamachi are some networking tools for Windows we recommend that can help simplify this process if you do not know how, don’t have the will, or are uncomfortable opening your router port for people to connect. We won’t involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
+
+**Pros and Cons With Each Recommended Networking Tool:**
+
+* [playit.gg](https://playit.gg/): **We recommend this networking tool for P2MM for easy setup and its in-general reliability.**
+  * Pros: Easy setup and has connections go through their secure servers before connecting to you.
+  * Cons: You must download a separate application and can only configure settings on their website. Because a connection goes through their servers before getting to you, there might be lag or more latency than a more direct connection.
+* [Radmin VPN](https://www.radmin-vpn.com/): **We recommend this networking tool with P2MM if you want a secure P2MM server.**
+  * Pros: Works seamlessly with P2:MM and lets you create private network lobbies connected through a password. Lobbies are also direct connections, meaning less lag then if you were to use PlayIt.
+  * Cons: Unfortunately, it's only for Windows, and everyone needs it installed to join your private network.
+* [Hamachi](https://vpn.net/):
+  * Pros: Similar to Radmin VPN
+  * Cons: Not updated too often. Everyone needs the application installed to connect to your server.
+
 ### Port Forwarding
 
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router’s model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router’s configuration menu.
@@ -41,22 +57,6 @@ Once you’ve found the menu, you must get your local IPv4 address. Open Command
 Take your local IP address and stick it to where you give your local IP address that needs to be port forwarded. The ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP. Below is an example of a port forwarding configuration for P2:MM.
 
 <img src="Wiki-Images/General-Installation-Guide-Photos/portforwardconfig.png" alt="Port Forwarding Config" width="500"/>
-
-### Networking Tool
-
-playit.gg, Radmin VPN, and Hamachi are some networking tools for Windows we recommend that can help simplify this process if you do not know how, don’t have the will, or are uncomfortable opening your router port for people to connect. We won’t involve instructions on how to each set these up as those programs are either straightforward or have their own guides on how to set them up. All you need to know is that the ports Portal 2 uses are 27015 and 27016, and the protocol used is UDP.
-
-**Pros and Cons With Each Recommended Networking Tool:**
-
-* [playit.gg](https://playit.gg/): **We recommend this networking tool for P2MM for easy setup and its in-general reliability.**
-  * Pros: Easy setup and has connections go through their secure servers before connecting to you.
-  * Cons: You must download a separate application and can only configure settings on their website. Because a connection goes through their servers before getting to you, there might be lag or more latency than a more direct connection.
-* [Radmin VPN](https://www.radmin-vpn.com/): **We recommend this networking tool with P2MM if you want a secure P2MM server.**
-  * Pros: Works seamlessly with P2:MM and lets you create private network lobbies connected through a password.
-  * Cons: Unfortunately, it's only for Windows, and everyone needs it installed to join your private network.
-* [Hamachi](https://vpn.net/):
-  * Pros: Been around for a while, well known, and works when set up correctly.
-  * Cons: Not updated too often, can be complicated to set up if you're not too experienced with setting these things up.
 
 ## Running the Launcher and Configuring The Portal 2: Multiplayer Mod
 
