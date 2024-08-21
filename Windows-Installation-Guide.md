@@ -48,6 +48,8 @@ playit.gg, Radmin VPN, and Hamachi are some networking tools for Windows we reco
 
 ### Port Forwarding
 
+$\color{hsl(0,100%,50%)}{\textsf{If you use this method, your server will be accessible by server browsers!}}$
+
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router’s model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router’s configuration menu.
 
 Once you’ve found the menu, you must get your local IPv4 address. Open Command Prompt by pressing `Win + X` then clicking on "Command Prompt". A Command Prompt window should now be open. Next, type in `ipconfig` and press enter. Find the network adapter you’re using for your internet connection and get your `IPv4 Address` from that device. An example of this is in the image below.
