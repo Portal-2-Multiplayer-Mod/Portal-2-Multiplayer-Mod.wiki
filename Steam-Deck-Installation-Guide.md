@@ -18,6 +18,9 @@ After Installation Information:
 
 This guide will break down each step into more detail for you to understand how to set up and use the mod. This guide differs from the Windows and Linux ones because it has parts specific toward Steam Deck. The Portal 2: Multiplayer Mod will be referred also as P2:MM in this guide.
 
+## IMPORANT:
+We do not have a compiled `.so` of the mods plugin so you will need to run Portal 2 with Proton or equivalent for the mod to load. If you know how to get signatures and byte patches for the Linux version of Portal 2, we need help adding them so we can have a Linux version of the plugin. Feel free to let us know if you want to help in our Discord server or make a fork of the plugins repository. https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod-Plugin
+
 ## Download The Launcher Executable and xclip/wl-clipboard Through Pacman
 
 First things first, you need to go into Desktop Mode on your Steam Deck. Open up the Steam menu by pressing the Steam button on your Steam Deck, select "Power", then select "Switch to Desktop". You will now be transported to the KDE X11 desktop environment.
