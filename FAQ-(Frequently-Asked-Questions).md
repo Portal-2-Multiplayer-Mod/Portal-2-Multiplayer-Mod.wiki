@@ -17,23 +17,15 @@
 
 There are currently some issues with the launcher or Portal 2 that can't be fixed or problems that have been on and off. Below are some of the common issues and some solutions to them. We've had a lot of cases where some people's computers or Portal 2 installations won't cooperate and can't run the mod. We will try our best to help you in a mod-help post on our [Discord server](https://discord.com/invite/kW3nG6GKpF) if any of the below solutions don't work.
 
-### Portal 2: Multiplayer Mod Versions `2.1.0` And Older No Longer Work Properly
+### Steam No Login
 
-Not too long ago (as of February 9th, 2024), Valve updated Portal 2 several times, patching exploits and other bugs. Unfortunately, the update done on February 5th, 2024, has thrown off the launchers patching for `2.1.0` and older, causing them to no longer work, crashing the game immediately as it starts. This crash hasn't been the case for `2.2.0` and newer releases, as a different patching method is used with a Source engine plugin at runtime rather than patching the DLLs and then starting the game, which the launcher initially did.
+For those having problems with a "No Steam Logon" error that occurred not too long ago, Valve has made updates to Portal 2 that have caused these disconnect messages to appear for all multiplayer sessions and not just P2:MM. ~~However, later on, Valve seems to have fixed this issue, but if it ever appears, make sure your game is up to date.~~
+
+As of around 8/10/24, the problem has started occurring again, however there was no game update around this time. We believe Valve did something to their master server which is causing issues to both vanilla (non-modded) Portal 2 as well as P2:MM. **A work around for this is using `sv_lan 1` in the console and/or Custom Launch Options in order to have Portal 2 not connect to the master server. This should prevent the error from occurring and should still allow for clients to connect.**
 
 ### Linux Systems Need To Use Proton On Portal 2
 
 Because of updates done to Portal 2, as mentioned in the above issue, our byte patches for Linux have misaligned to a point where they won't work, crashing the game. We need help fixing this due to the tedious nature of reverse engineering, the need for more knowledge among developers to accomplish such a task, and those who know are currently unavailable. However, our Windows patches still work. The current solution is to use Proton or similar for Portal 2 to be treated as if it were run on Windows, meaning it uses the patched Windows DLLs. Proton or similar will also use the Windows version of the P2:MM Source engine plugin to run the mod, as we still don't have the Linux version compiled. We plan to get this fixed eventually.
-
-### Runtime Error On Game Launcher
-
-As mentioned in the first issue, because of updates done to Portal 2 on Windows, there might occasionally be a "Runtime Error" pop-up when the game starts. Our patches cause this error, but thankfully, nothing appears to be broken. If this pop-up appears, don't close it. You can see an image of it below. The game will not close and will run like nothing has happened.
-
-<img src="Wiki-Images/FAQ/runtimeerror.png" alt="Runtime Error" width="600"/>
-
-### Steam No Login
-
-For those having problems with a "No Steam Logon" error that occurred not too long ago, Valve has made updates to Portal 2 that have caused these disconnect messages to appear for all multiplayer sessions and not just P2:MM. However, later on, Valve seems to have fixed this issue, but if it ever appears, make sure your game is up to date.
 
 ### Portal 2 Installed On A Different Drive Causing Issues
 
@@ -41,9 +33,19 @@ In older versions of the launcher for Windows systems, checks for Portal 2 insta
 
 The simplest solution for Windows would be to specify the path manually. The launcher will then be able to find your Portal 2 installation. If that doesn't work, moving your Portal 2 installation to your central `C:` drive is simple.
 
-A tacky solution if you don't want to transfer your installation or can't due to lack of disk space is to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`p2mm\ModFiles\Portal 2\install_dlc\(these files)`) from the local p2mm directory (`C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0) into the `portal2_dlc` folder. From there, you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +clear +map mp_coop_lobby_3` (see image below), then manually start the game through Steam. This manual setup should work.
+A tacky solution if you don't want to transfer your installation or can't due to lack of disk space is to manually make a `portal2_dlc#` folder (# being the next number after whatever other `portal2_dlc#` folders you have), sticking the inside contents of the ModFiles (`p2mm\ModFiles\Portal 2\install_dlc\(these files)`) from the local p2mm directory (`C:\Users\(current user)\Documents\p2mm` for Windows, `~/.config/p2mm` for Linux, and `~/Documents/p2mm` for Steam Deck/Steam OS 3.0) into the `portal2_dlc` folder. From there, you set the launch options to Portal 2 `-novid -allowspectators -nosixense -conclearlog -usercon +map mp_coop_lobby_3` (see image below), then manually start the game through Steam. This manual setup should work.
 
 <img src="Wiki-Images/FAQ/steamlaunchoptions.png" alt="Steam Launch Options" width="600"/>
+
+### Portal 2: Multiplayer Mod Versions `2.1.0` And Older No Longer Work Properly
+
+Not too long ago (as of February 9th, 2024), Valve updated Portal 2 several times, patching exploits and other bugs. Unfortunately, the update done on February 5th, 2024, has thrown off the launchers patching for `2.1.0` and older, causing them to no longer work, crashing the game immediately as it starts. This crash hasn't been the case for `2.2.0` and newer releases, as a different patching method is used with a Source engine plugin at runtime rather than patching the DLLs and then starting the game, which the launcher initially did.
+
+### Runtime Error On Game Launcher
+
+As mentioned in the first issue, because of updates done to Portal 2 on Windows, there might occasionally be a "Runtime Error" pop-up when the game starts. Our patches cause this error, but thankfully, nothing appears to be broken. If this pop-up appears, don't close it. You can see an image of it below. The game will not close and will run like nothing has happened.
+
+<img src="Wiki-Images/FAQ/runtimeerror.png" alt="Runtime Error" width="600"/>
 
 ## Setting Up P2:MM
 
