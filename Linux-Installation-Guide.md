@@ -18,6 +18,9 @@ After Installation Information:
 
 This guide will break down each step into more detail for you to understand how to set up and use the mod. You need to get the latest version of Portal 2: Multiplayer Mod, as it is the most optimized version, and currently the only one thats working. The Portal 2: Multiplayer Mod will be referred to as P2:MM in this guide.
 
+## IMPORANT:
+We do not have a compiled `.so` of the mods plugin so you will need to run Portal 2 with Proton or equivalent for the mod to load. If you know how to get signatures and byte patches for the Linux version of Portal 2, we need help adding them so we can have a Linux version of the plugin. Feel free to let us know if you want to help in our Discord server or make a fork of the plugins repository. https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod-Plugin
+
 ## Download The Launcher Executable and xclip/wl-clipboard Through Pacman
 
 It is recommended to have installed `xclip` if you're using X11 or `wl-clipboard` if you're using Wayland if you want to paste into input prompts and get the workshop `changelevel` command copied to your clipboard. Open your distribution terminal and install `xclip` if X11 or `wl-clipboard` if Wayland, using your systems package manager. The copy-paste system we used before was with `pyperclip`, but this wasn't fully compatible with some distributions. It turns out that all `pyperclip` does for Linux systems is try running the copy-paste operations with `xclip/wl-clipboard` using OS command calls. It looks for other Linux or Python packages to handle the copy-paste operations if `xclip/wl-clipboard` isn't installed. Because of the mixed compatibility and how we didn't want to import/pack a Python module we wouldn't use directly, we decided it was best to have the user install `xclip/wl-clipboard` and the launcher would make the appropriate OS command calls.
