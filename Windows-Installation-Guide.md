@@ -47,8 +47,9 @@ playit.gg, Radmin VPN, and Hamachi are some networking tools for Windows we reco
   * Cons: Not updated too often. Everyone needs the application installed to connect to your server.
 
 ### Port Forwarding
-
 $\color{hsl(0,100%,50%)}{\textsf{If you use this method, your server will be accessible by server browsers!}}$
+
+### Currently broken as of 8/10/24 due to the [No Steam Logon](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-%28Frequently-Asked-Questions%29/_edit#steam-no-logon) issue.
 
 Port forwarding is the easiest method but challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router’s model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router’s configuration menu.
 
