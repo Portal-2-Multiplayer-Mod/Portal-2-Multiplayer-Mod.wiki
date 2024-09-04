@@ -17,11 +17,11 @@
 
 There are currently some issues with the launcher or Portal 2 that can't be fixed or problems that have been on and off. Below are some of the common issues and some solutions to them. We've had a lot of cases where some people's computers or Portal 2 installations won't cooperate and can't run the mod. We will try our best to help you in a mod-help post on our [Discord server](https://discord.com/invite/kW3nG6GKpF) if any of the below solutions don't work.
 
-### Steam No Login
+### Steam No Logon
 
 For those having problems with a "No Steam Logon" error that occurred not too long ago, Valve has made updates to Portal 2 that have caused these disconnect messages to appear for all multiplayer sessions and not just P2:MM. ~~However, later on, Valve seems to have fixed this issue, but if it ever appears, make sure your game is up to date.~~
 
-As of around 8/10/24, the problem has started occurring again, however there was no game update around this time. We believe Valve did something to their master server which is causing issues to both vanilla (non-modded) Portal 2 as well as P2:MM. **A work around for this is using `sv_lan 1` in the console and/or Custom Launch Options in order to have Portal 2 not connect to the master server. This should prevent the error from occurring and should still allow for clients to connect.**
+As of around 8/10/24, the problem has started occurring again, however there was no game update around this time. We believe Valve did something to their master server which is causing issues to both vanilla (non-modded) Portal 2 as well as P2:MM. **A work around for this is using `sv_lan 1` in the console and/or Custom Launch Options in order to have Portal 2 not connect to the master server. This should prevent the error from occurring, but comes at the cost of not being able to connect via Port Forwarding.** Alternative methods such as [PlayIt or Radmin VPN](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/Windows-Installation-Guide#networking-tool) are **required** for players to still connect to your lobby.
 
 ### Linux Systems Need To Use Proton On Portal 2
 
