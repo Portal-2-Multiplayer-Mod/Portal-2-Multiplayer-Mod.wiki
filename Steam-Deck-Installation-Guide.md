@@ -56,8 +56,6 @@ playit.gg and Hamachi are some networking tools for Linux we recommend that can 
 
 $\color{hsl(0,100%,50%)}{\textsf{If you use this method, your server will be accessible by server browsers!}}$
 
-### Currently broken as of 8/10/24 due to the [No Steam Logon](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-%28Frequently-Asked-Questions%29/_edit#steam-no-logon) issue.
-
 Port forwarding can be challenging for those who are not experienced with network configuration. Every router has a different GUI and configuration menu, so we do not have an exact guide on how to port forward. Looking up your router's model with "port forwarding" should help you figure out what to do with your router. Typically, the port forwarding menu is in the advanced setting sections of the router's configuration menu.
 
 Once you’ve found the menu, you must get your local IPv4 address. There are multiple ways you can find your IPv4 on Steam Deck, the way we recommend is using Konsole. Open Konsole then type in `ip -4 -c -o address` and press enter. This will output only IPv4 addresses coloring them and also outputting them along side which IPv4 is associated with which network adapters your Steam Deck has. Find the network adapter you’re using for your internet connection and get the IPv4 from that device. An example of this is in the image below.
