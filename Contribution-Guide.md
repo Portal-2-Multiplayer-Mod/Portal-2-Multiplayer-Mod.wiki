@@ -21,14 +21,18 @@ Once you done with adding P2MM support for either method, send a DM to one of th
 
 Thanks for your contributions to P2MM!
 
-## Q: Can I add a translation to the P2MM Launcher?
+## Q: Can I add a translation?
 
-A: Yes! Please do! We are in need of some translations for our launcher so non-native English users can understand what each part of the launcher does.
+A: Yes! Please do! We are in need of some translations for our launcher and ingame so non-native English users can understand what each part of the mod does.
 
-Head to the GitHub repository (see **Resources** below) and make a repo fork. Make sure you are making your edits on the dev branch. You can download the repo anywhere you want. In the `src/languages` folder, make a copy of the `English.json` file and rename it to the language you're translating for. Inside the file, make your translations in each JSON key's value associated with the translation. Do not change the name of the key, as the launcher won't be able to display your translation, leading to a crash. Please make sure to keep the same formatting as the original English translation, including any spaces, quotation marks, slashes, and any `\n's` in the initial values. Removing them might make your translation not appear correctly in the launcher, but feel free to add any if you believe it will make it display better.
+### Translating the Launcher
+Head to the GitHub repository (see **Resources** below) and make a repo fork. [Make sure you are making your edits on the dev branch.](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/tree/dev) You can download the repo anywhere you want. In the `src/languages` folder, make a copy of the `English.json` file and rename it to the language you're translating for. Inside the file, make your translations in each JSON key's value associated with the translation. Do not change the name of the key, as the launcher won't be able to display your translation, leading to a crash. Please make sure to keep the same formatting as the original English translation, including any spaces, quotation marks, slashes, and any `\n's` in the initial values. Removing them might make your translation not appear correctly in the launcher, but feel free to add any if you believe it will make it display better.
 
 Once you're finished translating, test if your translation appears correctly. If you see a bunch of characters appear as question marks, then the language being translated doesn't support the default font we use. Find a font that looks similar to the original pixel font and supports the language of the translation. Place it into the `src/GUI/assets/fonts` folder. At the top of the JSON translation file, change out the font that is used with the font you placed into the `src/GUI/assets/fonts` folder. If the language displays appropriately, then you are good to go!
+### Translating the Main Menu
+Clone the [dev](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/tree/dev) branch if you haven't already.
+Go to your Portal 2 install and navigate to `Portal 2\portal2_dlc2\resource`. Once there, <u>only copy</u> `basemodui_[your-language]`. Next, go to `Portal-2-Multiplayer-Mod\src\ModFilesVPK\pak01_dir\resource` and paste the file. if it already exists, the language was already translated. Open up a non-english file and copy lines `6` to `44` and copy them to your translation. Do not edit the [english] lines as they are intended. Edit lines `26` to `44` to your desired language, then test it out and see if everything fits properly.
+### Translating the README
+Copy the README located in the root directory of `Portal-2-Multiplayer-Mod` and translate what you can. In the name of the README file, make sure to add the sub-tag for your language. Example for Spanish: `README-es.md`. From there, you need to make a pull request from your forked dev branch to the original repo's dev branch. We will then ensure everything is working in order and add the detection for your language on systems that have that language set to default.
 
-We also recommend making a README file for your translation. That way, both the launcher and repo accommodate the language. In the name of the README file, make sure to add the sub-tag for your language. Example for Spanish: `README-es.md` From there, you need to make a pull request from your forked dev branch to the original repo's dev branch. We will then ensure everything is working in order and add the detection for your language on systems that have that language set to default.
-
-Thanks for your contribution to P2MM!
+Thank you for your contribution to P2MM! If you are in our discord, you will be given the `Contributor` role!
