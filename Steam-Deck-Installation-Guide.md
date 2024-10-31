@@ -48,6 +48,8 @@ playit.gg and Hamachi are some networking tools for Linux we recommend that can 
 * [playit.gg](https://playit.gg/): **We recommend this networking tool for P2MM for easy setup and its in-general reliability.**
   * Pros: Easy setup and has connections go through their secure servers before connecting to you. _Only the host needs the application._
   * Cons: You can only configure settings on their website. Because a connection goes through their servers before getting to you, there might be lag or more latency than a more direct connection.
+
+  **WARNING**: PlayIt version 0.15.26 is currently broken. please use [0.15.25](https://github.com/playit-cloud/playit-agent/releases/download/v0.15.25/playit-windows-x86_64-signed.exe)!!!
 * [Hamachi](https://vpn.net/):
   * Pros: Works seamlessly with P2:MM and lets you create private network lobbies connected through a password. Lobbies are also direct connections, meaning less lag then if you were to use PlayIt.
   * Cons: Not updated too often. Everyone needs the application installed to connect to your server.
