@@ -1,5 +1,7 @@
 # Contributing To P2MM:
 
+# !!! This guide is out of date. Some things are still relevant, but some other information is out of date. Head on over to our Discord server if you have any questions !!!
+
 ## Q: Can I add support for P2MM to a workshop map?
 
 A: Yes, you will need extensive knowledge of how to program in Portal 2's VScript language, Squirrel, or have experience making/editing Hammer maps for Portal 2. There are two methods to add support to a workshop map: Making a map support file and making the map support for P2MM directly in Hammer.
