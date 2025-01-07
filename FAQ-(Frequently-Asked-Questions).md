@@ -182,13 +182,6 @@ A: No, you can't get achievements in P2:MM because P2:MM performs specific actio
 
 A: P2:MM can cause some weirdness with your cooperative saves, as the cooperative initiative saves are an internal system of Portal 2 and can't be controlled without extensive patches. Because `sv_cheats` (as mentioned above) is used to perform specific actions, this also contributes to some save weirdness. It's also been determined that in cases where the game fails to connect to Steam servers to check for cooperative save data and load it, progress will start back at zero until the user reconnects to the Steam servers.
 
-Some ways you can manipulate/fix your save progress would be to use the following console commands:
-
-- `p2mm_cut_progress`: Resets all the cooperative initiative's progress to zero.
-- `p2mm_label_coop_completed`: Marks all cooperative initiative maps completed.
-- `p2mm_label_coop_incompleted`: Marks all cooperative initiative maps incomplete.
-- `p2mm_course_#_completed`: Mark a specific cooperative initiative branch/course complete. You need to supply the branch number.
-
 ### **Q: I'm noticing player models sometimes T-Posing. What's that about?**
 
 A: We don't know precisely what the issue with that is. It might just be that the game struggles a bit when there are a lot of players. Changing the level or restarting a level usually fixes it. While this does not impact anything, it is funny to see Atlas or P-Body sliding around while T-Posing.
