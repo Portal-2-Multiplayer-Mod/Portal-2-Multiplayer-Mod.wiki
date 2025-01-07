@@ -16,13 +16,19 @@
 
 ## Current Supported Portal 2 Branch-Based Games
 Here is a list of Source Engine/Portal 2 branch-based games that P2:MM can run with.
-The plugin will shut down any unsupported games because the game can be very buggy or crash immediately.
-If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load but heed caution regarding bugs and potential crashes.
-| Game 🎮  | 2.2.3 (main/stable) ⭐| 2.3 (dev/unstable) ⚠ |
-| -------  | ---------------------- | -------------------- |
-| Portal 2 |          ✅           |           ✅         |
-| Portal 2 |          ✅           |           ✅         |
-| Portal 2 |          ✅           |           ✅         |
+The plugin will shut down any unsupported games because they can be very buggy or crash immediately.
+
+***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!*** If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be cautious about bugs and potential crashes.
+
+| Game 🎮             | 2.2.3 (main/latest) ⭐| 2.3 (dev/unstable) ⚠ |
+| ------------------- | ---------------------- | -------------------- |
+| Portal 2            |          ✅           |           ✅         |
+| Portal Stories: Mel |          ❌           |           ✅         |
+| Aperture Tag        |          ❌           |           ❌         |
+| Aperture Tag        |          ❌           |           ❌         |
+| Aperture Tag        |          ❌           |           ❌         |
+
+We are only focusing on adding support for **high-quality** Steam-based Portal 2 branch-based games. If you don't see a Portal 2 branch-based game here that you want to be supported, you are free to add support in both the launcher and plugin repositories. Let us know that you want your support added to the list, and after we test it and confirm everything works, it will be added to the table.
 
 ## Current Issues With P2:MM
 
