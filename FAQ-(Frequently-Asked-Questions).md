@@ -25,8 +25,10 @@ The plugin will shut down any unsupported games because they can be very buggy o
 | Portal 2            |          ✅           |           ✅         |
 | Portal Stories: Mel |          ❌           |           ✅         |
 | Aperture Tag        |          ❌           |           ❌         |
-| Aperture Tag        |          ❌           |           ❌         |
-| Aperture Tag        |          ❌           |           ❌         |
+| Portal Reloaded     |          ❌           |           ❌         |
+| INFRA               |          ❌           |           ❌         |
+| The Stanley Parable |          ❌           |           ❌         |
+| Portal: Divinity    |          ❌           |           ❌         |
 
 We are only focusing on adding support for **high-quality** Steam-based Portal 2 branch-based games. If you don't see a Portal 2 branch-based game here that you want to be supported, you are free to add support in both the launcher and plugin repositories. Let us know that you want your support added to the list, and after we test it and confirm everything works, it will be added to the table.
 
