@@ -8,10 +8,21 @@
 
 **FAQ Categories:**
 
+- [Current Supported Portal 2 Branch-Based Games]()
 - [Current Issues With P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#current-issues)
 - [Setting Up P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#setting-up-p2mm)
 - [Interacting With P2:MM](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#interacting-with-p2mm)
 - [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
+
+## Current Supported Portal 2 Branch-Based Games
+Here is a list of Source Engine/Portal 2 branch-based games that P2:MM can run with.
+The plugin will shut down any unsupported games because the game can be very buggy or crash immediately.
+If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load but heed caution regarding bugs and potential crashes.
+| Game 🎮  | 2.2.3 (main/stable) ⭐| 2.3 (dev/unstable) ⚠ |
+| -------  | ---------------------- | -------------------- |
+| Portal 2 |          ✅           |           ✅         |
+| Portal 2 |          ✅           |           ✅         |
+| Portal 2 |          ✅           |           ✅         |
 
 ## Current Issues With P2:MM
 
