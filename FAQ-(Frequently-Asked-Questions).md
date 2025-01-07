@@ -20,15 +20,15 @@ The plugin will shut down any unsupported games because they can be very buggy o
 
 ***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!*** If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be cautious about bugs and potential crashes.
 
-| Game 🎮             | 2.2.3 (main/latest) ⭐| 2.3 (dev/unstable) ⚠ |
-| ------------------- | ---------------------- | -------------------- |
-| Portal 2            |          ✅           |           ✅         |
-| Portal Stories: Mel |          ❌           |           ✅         |
-| Aperture Tag        |          ❌           |           ❌         |
-| Portal Reloaded     |          ❌           |           ❌         |
-| INFRA               |          ❌           |           ❌         |
-| The Stanley Parable |          ❌           |           ❌         |
-| Portal: Divinity    |          ❌           |           ❌         |
+| Game 🎮             | 2.2.3 (main/latest) ⭐| 2.3 (dev/unstable) ⚠ | Notes: 📝                                                               |
+| ------------------- | ---------------------- | -------------------- | ------------------------------------------------------------------------ |
+| Portal 2            |          ✅           |           ✅         |                                                                          |  
+| Portal Stories: Mel |          ❌           |           ✅         |                                                                          |
+| Aperture Tag        |          ❌           |           ❌         | System needs to be added to give players a paint gun properly.           |
+| Portal Reloaded     |          ❌           |           ❌         | Time Portal needs to be reworked to work with more than two players.     |
+| INFRA               |          ❌           |           ❌         | Crashes immediately because the plugin's memory signatures are incorrect.|
+| The Stanley Parable |          ❌           |           ❌         | Technically works, full support has yet to be added.                     |
+| Portal: Divinity    |          ❌           |           ❌         | Loads into the main menu, crashes when loading level, however.           |
 
 We are only focusing on adding support for **high-quality** Steam-based Portal 2 branch-based games. If you don't see a Portal 2 branch-based game here that you want to be supported, you are free to add support in both the launcher and plugin repositories. Let us know that you want your support added to the list, and after we test it and confirm everything works, it will be added to the table.
 
