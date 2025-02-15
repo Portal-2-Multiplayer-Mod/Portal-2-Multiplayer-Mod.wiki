@@ -20,7 +20,9 @@ Here is a list of Source Engine/Portal 2 branch-based games that P2:MM can run w
 The plugin will shut down any unsupported games because they can be buggy or crash immediately.
 
 > [!NOTE]
-> ***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!*** If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be careful about any bugs and potential crashes.
+> ***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!***
+>
+> If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be careful about any bugs and potential crashes.
 
 | Game 🎮             | 2.2.3 (main/latest) ⭐| 2.3 (dev/unstable) ⚠ | Notes: 📝                                                               |
 | ------------------- | ---------------------- | -------------------- | ------------------------------------------------------------------------ |
