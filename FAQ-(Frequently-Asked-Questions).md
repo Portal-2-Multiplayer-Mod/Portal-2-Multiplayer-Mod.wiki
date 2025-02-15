@@ -2,7 +2,8 @@
 
 ***Please check out this wiki page before asking for help in the #mod-help channel of our [Discord server](https://discord.com/invite/kW3nG6GKpF)!***
 
-***WHEN IN DOUBT!!! VERIFY PORTAL 2 GAME FILE INTEGRITY IN STEAM FOR BOTH THE HOST AND CLIENTS! MAKE SURE ONLY THE HOST IS RUNNING THE MOD!!!***
+> [!IMPORTANT]
+> ***WHEN IN DOUBT!!! VERIFY PORTAL 2 GAME FILE INTEGRITY IN STEAM FOR BOTH THE HOST AND CLIENTS! MAKE SURE ONLY THE HOST IS RUNNING THE MOD!!!***
 
 <img src="Wiki-Images/FAQ/itworks.png" alt="It Works :D" width="200"/>
 
@@ -15,22 +16,25 @@
 - [In-Game Issues](https://github.com/Portal-2-Multiplayer-Mod/Portal-2-Multiplayer-Mod/wiki/FAQ-(Frequently-Asked-Questions)#in-game-issues)
 
 ## Current Supported Portal 2 Branch-Based Games
-Here is a list of Source Engine/Portal 2 branch-based games that P2:MM can run with.
-The plugin will shut down any unsupported games because they can be very buggy or crash immediately.
+Here is a list of Source Engine/Portal 2 branch-based games that P2:MM can run with or are planned to be supported with P2:MM.
+The plugin will shut down any unsupported games because they can be buggy or crash immediately.
 
-***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!*** If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be cautious about bugs and potential crashes.
+> [!NOTE]
+> ***Only applicable to 2.3 (dev/unstable branch)! Not needed for the latest build!*** If you wish to try to start the unsupported game anyway, add `-forcep2mmload` to the custom launch options in the launcher. The plugin will continue to load, but please be careful about any bugs and potential crashes.
 
 | Game 🎮             | 2.2.3 (main/latest) ⭐| 2.3 (dev/unstable) ⚠ | Notes: 📝                                                               |
 | ------------------- | ---------------------- | -------------------- | ------------------------------------------------------------------------ |
-| Portal 2            |          ✅           |           ✅         |                                                                          |  
-| Portal Stories: Mel |          ❌           |           ✅         |                                                                          |
-| Aperture Tag        |          ❌           |           ❌         | System needs to be added to give players a paint gun properly.           |
+| Portal 2            |          ✅           |           ✅         | If this didn't work there would be no P2:MM in the first place LOL.      |  
+| Portal Stories: Mel |          ❌           |           ✅         | Support has been completed on `dev` and will be released later.          |
+| Aperture Tag        |          ❌           |           ❌         | System needs to be added to properly give players a paint gun.           |
 | Portal Reloaded     |          ❌           |           ❌         | Time Portal needs to be reworked to work with more than two players.     |
 | INFRA               |          ❌           |           ❌         | Crashes immediately because the plugin's memory signatures are incorrect.|
-| The Stanley Parable |          ❌           |           ❌         | Technically works, full support has yet to be added.                     |
-| Portal: Divinity    |          ❌           |           ❌         | Loads into the main menu but crashes when loading level.                 |
+| The Stanley Parable |          ❌           |           ⚠          | Hasn't been fully tested, and full support has yet to be added.          |
+| Portal: Divinity    |          ❌           |           ❌         | Loads into the main menu but crashes when loading level. Support will be added once it is released on Steam.                |
+| Portal 2: RTX       |          ❌           |           ⚠          | Previous testing has shown it to work. However, RTX is still WIP and is not currently the smoothest experience. Support will be fully implemented once released on Steam.               |
+| Portal 2: VR Mod    |          ❌           |           ⚠          | Support has been added on `dev`. Only works properly for version `1.5` despite coop support being added in the later versions. Will look into support for newer versions if a new non-pre-release release is published. |
 
-We are only focusing on adding support for **high-quality** Steam-based Portal 2 branch-based games. If you don't see a Portal 2 branch-based game here that you want to be supported, you are free to add support in both the launcher and plugin repositories. Let us know that you want your support added to the list, and after we test it and confirm everything works, it will be added to the table.
+We are only focusing on adding support for generally popular Steam-based Portal 2 branch-based games or mods. If you don't see a Portal 2 branch-based game here that you want to be supported, you can add support in both the launcher and plugin repositories. Let us know if you want your support added to the list. After we test it, confirm everything works, and confirm it has no content that can violate Steam's TOS or any inappropriate content, it will be added to the table. Portal 2 SourceMod support is still being determined as it has several other factors compared to Steam-based games.
 
 ## Current Issues With P2:MM
 
